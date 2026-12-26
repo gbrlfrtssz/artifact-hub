@@ -83,7 +83,7 @@ window.HUB = {
         {
           id: 'issueone',
           name: 'Issue One',
-          sub: 'Trips as magazines, from PDFs. Creating trips with AI needs the Claude version',
+          sub: 'Plans trips and turns them into magazines. New itineraries open in Claude',
           url: 'apps/issueone/',
           pack: 'issueone',
           wide: 1,

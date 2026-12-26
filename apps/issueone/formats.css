@@ -159,3 +159,17 @@
 @container (max-width:680px){.mast{font-size:17px;gap:12px}.mast .bc{max-width:26cqw;height:1.3em}.f-luxury .cover:has(.mast) .ph,.f-luxury .cover:has(.mast) .slides{margin-top:62px}.f-minimal .cover:has(.mast) .ct{top:78px}.f-explorer .mast{height:50px}.f-explorer .cover:has(.mast) .ph:first-child{top:4%}.f-explorer .cover:has(.mast) .col1{top:32%}.f-explorer .cover:has(.mast) .col2{top:42%}.bk{grid-template-columns:minmax(0,1fr)}.bn{grid-row:auto;font-size:62cqw}.f-minimal .bn{font-size:44cqw}.back{padding-bottom:60px}}
 .f-luxury .pg.p-back,.f-minimal .pg.p-back,.f-luxury .p-back .bn+*{color:var(--ink)}
 @container (min-width:681px){.f-explorer .cover:has(.mast) .ph:first-child{height:57%}}
+
+/* nothing gets cut: cards grow with what is inside, and labels keep their own space */
+.ban .art:not(.wide){display:none}
+.td b{margin-bottom:.1em}.f-luxury .td b{line-height:1.12}
+.mag .tile strong,.mag .dish strong,.mag .bite strong{overflow-wrap:anywhere;max-width:100%}
+.mag:not(.f-luxury,.f-minimal) .days .day .tile{height:auto;min-height:clamp(320px,44cqw,640px)}.mag:not(.f-luxury,.f-minimal) .days .long .tile{min-height:clamp(360px,48cqw,700px)}.mag:not(.f-luxury,.f-minimal) .days .day.n1 .tile.np{min-height:clamp(360px,42cqw,620px)}
+.mag:not(.f-luxury,.f-minimal) .days .day .tile{display:grid}.mag:not(.f-luxury,.f-minimal) .days .day .tile .tb{position:relative;inset:auto;padding-top:clamp(104px,10cqw,150px);min-height:100%}
+@container (min-width:681px) and (max-width:1100px){.editing .day.n3 .tile .swap,.editing .day.n2 .tile .swap{position:absolute;top:12px;right:12px}.editing .day.n3 .tile .td{top:70px}.mag:not(.f-luxury,.f-minimal).editing .day.n3 .tile .tb,.editing .mag:not(.f-luxury,.f-minimal) .day.n3 .tile .tb{padding-top:160px}}
+@container (max-width:680px){
+.ban .art.wide{display:none}.ban .art:not(.wide){display:block}
+.mag .days .day.day{grid-template-columns:minmax(0,1fr)}.mag .days .day.day .tile:nth-child(n){grid-column:1/-1}
+.mag:not(.f-luxury,.f-minimal) .days .day .tile,.mag:not(.f-luxury,.f-minimal) .days .long .tile,.mag:not(.f-luxury,.f-minimal) .days .day.n1 .tile.np{height:auto;min-height:0}
+.mag:not(.f-luxury,.f-minimal) .days .day .tile .tb{padding-top:104px;min-height:104cqw}.mag:not(.f-luxury,.f-minimal) .days .day .tile.np .tb{min-height:92cqw}
+}

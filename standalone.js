@@ -10,5 +10,5 @@ if (!window.claude) {
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
   };
-  window.claude = { use: async (name) => (name === 'downloads' ? { save } : null) };
+  window.claude = { outside: true, use: async (name) => (name === 'downloads' ? { save } : null) };
 }

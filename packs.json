@@ -152,7 +152,7 @@
 }
 },
 "issueone": {
-"size": 24467715,
+"size": 24472905,
 "files": {
 "apps/issueone/apple-touch-icon.png": [
 "5904c6c5275b94a2",
@@ -223,8 +223,8 @@
 90260
 ],
 "apps/issueone/formats.css": [
-"1cfb58ce543bd406",
-52239
+"f9ab7f514c532361",
+53849
 ],
 "apps/issueone/icon-192.png": [
 "d77e51768db5454f",
@@ -615,16 +615,16 @@
 630798
 ],
 "apps/issueone/index.html": [
-"796173c7acc77c8a",
-25374
+"ada5fbf71b5460a5",
+25403
 ],
 "apps/issueone/js/app.js": [
-"319a5243de71a87d",
-70128
+"903f83531a13635c",
+73349
 ],
 "apps/issueone/js/art.js": [
-"673988c48b6654db",
-12620
+"bbb65d3bdb29bcb8",
+12913
 ],
 "apps/issueone/js/brand.js": [
 "3d7a9a7e3ab526ba",
@@ -647,8 +647,8 @@
 18844
 ],
 "apps/issueone/js/render.js": [
-"84c21a8b3c9f7cd7",
-48172
+"efc35a3c3d4449e6",
+48209
 ],
 "apps/issueone/lib/jspdf.umd.min.js": [
 "98ccf17aa10c20bb",
@@ -744,5 +744,5 @@
 "legends": {
 "size": 9700000
 },
-"_built": "2026-12-26T07:44:37+00:00"
+"_built": "2026-12-26T08:05:11+00:00"
 }

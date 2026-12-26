@@ -89,7 +89,7 @@ const credits = print => { const u = usedPhotos(print); return u.length ? `<div 
 
 const o_sample = () => T.canAsk;
 /* one drawing for the whole section, then names, a line about each, where it is and what it costs */
-const banner = (kind, title) => `<div class="ban">${art(kind, kind === 'stay' ? 1 : 0, true)}</div><h2>${title}</h2>`;
+const banner = (kind, title) => `<div class="ban">${art(kind, kind === 'stay' ? 1 : 0, true)}${art(kind, kind === 'stay' ? 1 : 0)}</div><h2>${title}</h2>`;
 const eats = r => { const by = {}; if (ctx.trip.plan) r.blocks.forEach(b => b.type === 'day' && b.slots.forEach((s, i) => { if (s.kind === 'food' && ctx.trip.pool[s.pid]) (by[b.place] ||= []).push({b, i, p: ctx.trip.pool[s.pid]}); })); return by; };
 const heads = () => { const n = ctx.trip.plan ? T.heads(ctx.trip.plan) : 1; return n > 1 ? ` <small>for ${n}</small>` : ''; };
 const dish = ({b, i, p}) => { const k = `slot:${b.id}:${i}`, y = p.price == null ? '<span class="dp na">no price found</span>' : cost(p, 'dp').replace(/<\/span>$/, (p.price ? heads() : '') + '</span>'), loc = ctx.edit ? ed('span', `pool.${p.id}.area`, p.area, 'dl', 'Area') : p.area ? `<span class="dl">${e(p.area)}</span>` : ''; return ctx.edit ? `<div class="dish">${ed('strong', `pool.${p.id}.name`, p.name)}${ed('p', `pool.${p.id}.why`, p.why, '', 'What to know')}<span class="dm">${loc}${y}</span>${act(k, p.name)}</div>` : `<${LIVE() ? `button type="button" data-item="${k}" data-rv` : 'div'} class="dish"><strong>${e(p.name)}</strong>${p.why ? `<span class="dw">${e(p.why)}</span>` : ''}<span class="dm">${loc}${y}</span></${LIVE() ? 'button' : 'div'}>`; };
