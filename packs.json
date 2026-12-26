@@ -101,31 +101,6 @@
 ]
 }
 },
-"newsletter": {
-"size": 108649,
-"files": {
-"apps/newsletter/apple-touch-icon.png": [
-"22078db18ebc42ce",
-10273
-],
-"apps/newsletter/icon-192.png": [
-"9e2ac70a78cc9bf5",
-10670
-],
-"apps/newsletter/icon-512.png": [
-"dbca0d94541cce42",
-27431
-],
-"apps/newsletter/index.html": [
-"6ec08f84b6741a1c",
-59832
-],
-"apps/newsletter/manifest.webmanifest": [
-"c73fc81a1b322426",
-443
-]
-}
-},
 "shiftboard": {
 "size": 163280,
 "files": {
@@ -752,5 +727,5 @@
 "legends": {
 "size": 9700000
 },
-"_built": "2026-12-26T08:24:57+00:00"
+"_built": "2026-12-26T12:10:17+00:00"
 }

@@ -6,7 +6,7 @@ Open only the file of the row you need. `tools/build.py` stops if a file is miss
 
 | What | Open |
 | --- | --- |
-| A project's name, text, link or category; add a project | `js/projects.js` |
+| A project's name, text, link or category; add a project; the Hub's version number | `js/projects.js` |
 | Buttons: Pause, Back to, category tabs, the tab inside each project | `css/buttons.css` |
 | Colours (light and dark), fonts, base sizes, motion | `css/base.css` |
 | Header, category bar, tiles, layout on a phone or computer | `css/hub.css` |

@@ -18,7 +18,6 @@ NONE = r'$^'
 APPS = {
     'chess': ('chess', r'README', NONE),
     'gllry': ('gllry', r'README|\.bat$', NONE),
-    'newsletter': ('newsletter', r'README', NONE),
     'shiftboard': ('shiftboard', r'README|GUIA|^src/|^test/|\.py$|\.gs$', NONE),
     'issueone': ('IssueOneApp', r'^README|^docs/', r'CREDITS'),
     # Motion is hidden in this version of the editor

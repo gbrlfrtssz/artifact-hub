@@ -41,6 +41,7 @@ const section = (g) => `
   </section>`;
 const tab = (g) => `<button class="hub-tab" data-g="${g.id}" aria-pressed="false">${g.name}</button>`;
 $('list').innerHTML = HUB.groups.map(section).join('');
+$('ver').textContent = 'v' + HUB.version;
 $('tabs').innerHTML = [{ id: 'all', name: 'All' }, ...HUB.groups].map(tab).join('');
 
 // Categories. The address keeps the open one: #games

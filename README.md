@@ -18,11 +18,10 @@ On a phone, open the link once with internet, wait until it says the projects op
 | Gllry | [gllry](https://github.com/gbrlfrtssz/gllry) |
 | Afterframe | [photoeditor](https://github.com/gbrlfrtssz/photoeditor), branch `gh-pages` |
 | Shiftboard | [shiftboard](https://github.com/gbrlfrtssz/shiftboard) |
-| Newsletter | [newsletter](https://github.com/gbrlfrtssz/newsletter) |
 | Issue One | [IssueOneApp](https://github.com/gbrlfrtssz/IssueOneApp) |
 | Chess Companion | [chess](https://github.com/gbrlfrtssz/chess) |
 
-Payslip and Barrington Study Assistant are private: the Online versions tab only links to them in Claude, and they need internet and the owner's account.
+Newsletter, Payslip and Barrington Study Assistant are private: the Online versions tab only links to them in Claude, and they need internet and the owner's account.
 
 ## When a project changes
 

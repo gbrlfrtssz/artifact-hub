@@ -3,6 +3,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
+  version: '1.1',
   groups: [
     {
       id: 'games',
@@ -95,13 +96,6 @@ window.HUB = {
           url: 'apps/shiftboard/',
           pack: 'shiftboard',
         },
-        {
-          id: 'newsletter',
-          name: 'Newsletter',
-          sub: 'Monthly team newsletter, exported as PDF',
-          url: 'apps/newsletter/',
-          pack: 'newsletter',
-        },
       ],
     },
     {
@@ -122,6 +116,12 @@ window.HUB = {
       id: 'online',
       name: 'Online versions',
       items: [
+        {
+          id: 'newsletter',
+          name: 'Newsletter',
+          sub: 'Monthly team newsletter, exported as PDF',
+          url: 'https://claude.ai/artifact/DMGpTfjQU4Q2QG2nCVRL24',
+        },
         {
           id: 'payslip',
           name: 'Payslip',

@@ -60,7 +60,12 @@ nav .in::-webkit-scrollbar {
 main {
   display: grid;
   gap: 52px;
-  padding-block: 30px calc(64px + env(safe-area-inset-bottom));
+  padding-block: 30px 40px;
+}
+footer {
+  color: var(--dim);
+  font-size: 15px;
+  padding-bottom: calc(40px + env(safe-area-inset-bottom));
 }
 h2 {
   font-size: clamp(30px, 8vw, 44px);
