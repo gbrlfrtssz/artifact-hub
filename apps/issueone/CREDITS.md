@@ -102,6 +102,7 @@ All from Wikimedia Commons, resized and cropped. Each photo keeps its own licenc
 ## Libraries
 
 - [jsPDF](https://github.com/parallax/jsPDF) 2.5.1, MIT
+- [MiniSearch](https://github.com/lucaong/minisearch) 7.3.0, MIT
 - [PDF.js](https://github.com/mozilla/pdf.js), Apache 2.0
 
 ## Fonts
