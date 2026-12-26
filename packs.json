@@ -653,7 +653,7 @@
 }
 },
 "photoeditor": {
-"size": 106444260,
+"size": 106518166,
 "files": {
 "apps/photoeditor/LICENSES.txt": [
 "d1bf0bbdfe512cc7",
@@ -696,12 +696,16 @@
 74561
 ],
 "apps/photoeditor/app.js": [
-"426fe220ab82175f",
-4065110
+"8c42cd1eef598a1a",
+4067007
+],
+"apps/photoeditor/icon.png": [
+"b56a0d3a86bb8e54",
+6103
 ],
 "apps/photoeditor/index.html": [
-"dc62ffc8e435bcad",
-993
+"445ea4c7a5ab227e",
+1286
 ],
 "apps/photoeditor/libraw.wasm": [
 "952ad840b341a420",
@@ -710,6 +714,10 @@
 "apps/photoeditor/motion/runtime1.js": [
 "a221bbca5194bb55",
 4569425
+],
+"apps/photoeditor/thumb.png": [
+"7c30a5b2940933d3",
+65613
 ]
 }
 },

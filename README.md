@@ -16,7 +16,7 @@ On a phone, open the link once with internet, wait until it says the projects op
 | --- | --- |
 | Legends games | [legends](https://github.com/gbrlfrtssz/legends) |
 | Gllry | [gllry](https://github.com/gbrlfrtssz/gllry) |
-| Photo and reel editor | [photoeditor](https://github.com/gbrlfrtssz/photoeditor), branch `gh-pages` |
+| Afterframe | [photoeditor](https://github.com/gbrlfrtssz/photoeditor), branch `gh-pages` |
 | Shiftboard | [shiftboard](https://github.com/gbrlfrtssz/shiftboard) |
 | Newsletter | [newsletter](https://github.com/gbrlfrtssz/newsletter) |
 | Issue One | [IssueOneApp](https://github.com/gbrlfrtssz/IssueOneApp) |

@@ -10,7 +10,7 @@ window.HUB = { offline: true, groups: [
     { id: 'shark', name: 'Shark Legends', sub: 'Futevôlei on the beach', url: '../legends/shark/', pack: 'legends', wide: 1 } ] },
   { id: 'photo', name: 'Photography', items: [
     { id: 'gllry', name: 'Gllry', sub: 'Photo portfolio. Offline, it shows the photos you have already seen', url: 'apps/gllry/', pack: 'gllry', wide: 1 },
-    { id: 'photoeditor', name: 'Photo and reel editor', sub: 'Film looks, RAW, masks and reels', url: 'apps/photoeditor/', pack: 'photoeditor', wide: 1 } ] },
+    { id: 'photoeditor', name: 'Afterframe', sub: 'Film looks, RAW, masks and reels', url: 'apps/photoeditor/', pack: 'photoeditor', wide: 1 } ] },
   { id: 'work', name: 'Work', items: [
     { id: 'issueone', name: 'Issue One', sub: 'Trips as magazines, from PDFs. Creating trips with AI needs the Claude version', url: 'apps/issueone/', pack: 'issueone', wide: 1 },
     { id: 'shiftboard', name: 'Shiftboard', sub: 'Give away, pick up and swap shifts. Needs internet for the shifts', url: 'apps/shiftboard/', pack: 'shiftboard' },
