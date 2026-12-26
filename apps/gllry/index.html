@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Gllry</title>
+    <meta name="description" content="Gllry is the photography portfolio of Gabriel Freitas: street, nature, beach, people and black and white photographs from the Gold Coast and beyond." />
+    <meta name="theme-color" content="#f2f1ed" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="preconnect" href="https://api.unsplash.com" />
+    <link rel="stylesheet" href="../../fonts/gllry.css">
+    <script>
+      // Set the theme before the page paints, so dark mode never flashes light.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem("gllry-theme"); } catch (e) {}
+        if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#gallery">Skip to the photographs</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="top">
+      <a class="wordmark" href="#top" aria-label="Gllry, back to top">Gllry</a>
+      <nav class="top__nav" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#collections">Collections</a>
+        <a href="#presets">Presets</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="top__actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to dark theme">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path d="M12 3.5a8.5 8.5 0 0 0 0 17z" /></svg>
+        </button>
+        <button class="menu-btn" id="menuButton" type="button" aria-expanded="false" aria-controls="menuPanel">Menu</button>
+      </div>
+    </header>
+
+    <div class="menu-panel" id="menuPanel" hidden>
+      <nav aria-label="Mobile">
+        <a href="#gallery">Gallery</a>
+        <a href="#collections">Collections</a>
+        <a href="#presets">Presets</a>
+        <a href="#about">About</a>
+      </nav>
+      <p>Gold Coast and wherever else the camera comes along.</p>
+    </div>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero__copy">
+          <h1>Minimal frames, chill atmosphere, letting images breathe like they should.</h1>
+          <p class="hero__lede">Gllry blends nature, streets and concept... or at least it tries to.</p>
+          <p class="hero__stats" id="heroStats">Photographs from the Gold Coast and beyond.</p>
+          <a class="text-link" href="#gallery">See the photographs</a>
+        </div>
+        <figure class="hero__photo">
+          <button class="hero__frame" id="heroFrame" type="button" aria-label="Open the latest photograph" disabled>
+            <img id="heroImage" alt="" />
+          </button>
+          <figcaption id="heroCaption">Latest upload</figcaption>
+        </figure>
+      </section>
+
+      <section class="gallery" id="gallery" aria-labelledby="galleryTitle">
+        <div class="gallery__head">
+          <h2 id="galleryTitle">Bits and pieces from recent shoots, nothing too serious.</h2>
+          <div class="gallery__controls">
+            <div class="tabs" id="tabs" role="tablist" aria-label="Collections" aria-controls="grid">
+              <span class="tabs__ink" id="tabsInk" aria-hidden="true"></span>
+            </div>
+            <label class="sort">
+              <span>Sort</span>
+              <select id="sortSelect">
+                <option value="random">Shuffled</option>
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+              </select>
+            </label>
+          </div>
+          <p class="gallery__status" id="galleryStatus" aria-live="polite"></p>
+        </div>
+        <div class="grid" id="grid"></div>
+        <div class="gallery__foot">
+          <button class="btn" id="moreButton" type="button" hidden>Show more photographs</button>
+        </div>
+      </section>
+
+      <section class="collections" id="collections" aria-labelledby="collectionsTitle">
+        <div class="section-head">
+          <h2 id="collectionsTitle">Collections</h2>
+          <p>Each one lives on Unsplash. Pick one to see it in the gallery.</p>
+        </div>
+        <div class="shelf" id="shelf"></div>
+      </section>
+
+      <section class="presets" id="presets" aria-labelledby="presetsTitle">
+        <div class="section-head">
+          <h2 id="presetsTitle">Presets and camera moods I keep going back to for some reason.</h2>
+          <p>Fujifilm recipes, set in camera on the X-T30 II. Open one to see the settings.</p>
+        </div>
+        <ul class="recipes" id="recipes"></ul>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="aboutTitle">
+        <figure class="about__photo" id="aboutPhotoFrame">
+          <img src="./assets/about/profile.jpg" alt="Gabriel Freitas" loading="lazy" width="1600" height="1067" />
+        </figure>
+        <div class="about__copy">
+          <h2 id="aboutTitle">A bit about me, the gear I actually use, and where you can find my work.</h2>
+          <p class="about__lead">I started taking photos out of British boredom, but at the time grey, dark environments really weren't my thing. Now in the Gold Coast, it's a pleasure to photograph people and places enjoying the best of the Australian weather.</p>
+          <p>Street portraits, people surfing, beaches, anything that might go unnoticed in the rush of everyday life, but when captured ends up telling a story.</p>
+          <p>Not every photo ends up on Instagram. Gllry is where the rest of them live.</p>
+          <dl class="gear">
+            <div><dt>Cameras</dt><dd>Fujifilm XT30ii, Action 5 Pro</dd></div>
+            <div><dt>Lenses</dt><dd>Fujifilm 18-55mm f3.5, Fujifilm 50-230mm f/4.5, Fujifilm XF23mm F2.8 R WR</dd></div>
+            <div><dt>Accessories</dt><dd>Variable ND2-400, Black Mist 1/4, UV filter</dd></div>
+          </dl>
+          <p class="about__links">
+            <a href="https://www.instagram.com/gbrlgallery/" target="_blank" rel="noreferrer">Instagram</a>
+            <a href="https://unsplash.com/@gbrlfrtssz?utm_source=gllry&amp;utm_medium=referral" target="_blank" rel="noreferrer">Unsplash</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span class="wordmark">Gllry</span>
+      <p>Photographs by Gabriel Freitas, hosted on <a href="https://unsplash.com/?utm_source=gllry&amp;utm_medium=referral" target="_blank" rel="noreferrer">Unsplash</a>.</p>
+    </footer>
+
+    <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Photograph viewer" hidden>
+      <div class="viewer__bar">
+        <span class="viewer__count" id="viewerCount"></span>
+        <div class="viewer__actions">
+          <button class="btn btn--ghost" id="flipButton" type="button" aria-pressed="false">The story</button>
+          <button class="btn btn--ghost" id="closeViewer" type="button">Close</button>
+        </div>
+      </div>
+      <div class="viewer__stage" id="viewerStage">
+        <button class="viewer__nav viewer__nav--prev" id="prevPhoto" type="button" aria-label="Previous photograph">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+        </button>
+        <div class="print" id="print">
+          <div class="print__inner" id="printInner">
+            <div class="print__face print__front" id="printFront" tabindex="0" role="button" aria-label="Turn the photograph over">
+              <img class="print__low" id="viewerLow" alt="" />
+              <img class="print__high" id="viewerHigh" alt="" />
+            </div>
+            <div class="print__face print__back" id="printBack" aria-live="polite">
+              <div class="back" id="backContent"></div>
+            </div>
+          </div>
+        </div>
+        <button class="viewer__nav viewer__nav--next" id="nextPhoto" type="button" aria-label="Next photograph">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+        </button>
+      </div>
+      <p class="viewer__credit" id="viewerCredit"></p>
+    </div>
+
+    <script src="./unsplash-config.js"></script>
+    <script src="./fallback-photos.js"></script>
+    <script src="./app.js"></script>
+  <script src="../../back.js"></script>
+</body>
+</html>

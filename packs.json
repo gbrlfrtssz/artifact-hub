@@ -1,0 +1,719 @@
+{
+"chess": {
+"size": 6091881,
+"files": {
+"apps/chess/CHESSJS_LICENSE.txt": [
+"c09370a8369f5626",
+1315
+],
+"apps/chess/STOCKFISH_LICENSE.txt": [
+"8ceb4b9ee5adedde",
+35147
+],
+"apps/chess/app.js": [
+"58d0d13553e8ef77",
+83725
+],
+"apps/chess/apple-touch-icon.png": [
+"d99e8f52c57b7294",
+8150
+],
+"apps/chess/chess.js": [
+"1a6803b787dc4a6f",
+47552
+],
+"apps/chess/icon-192.png": [
+"06e9edebadf0da9e",
+8799
+],
+"apps/chess/icon-512.png": [
+"dca8123fcc5ec68a",
+27127
+],
+"apps/chess/index.html": [
+"47860ba6c2e84fc0",
+23328
+],
+"apps/chess/manifest.webmanifest": [
+"23f05b7b91fd43fe",
+435
+],
+"apps/chess/model/LICENSE-chessbot.txt": [
+"9b60d2c1f91100cc",
+1068
+],
+"apps/chess/model/chessbot.bin": [
+"5357a4f9ab3492f3",
+4464180
+],
+"apps/chess/recognizer.js": [
+"104e813c7f3caf86",
+4235
+],
+"apps/chess/stockfish.asm.js": [
+"90e3c0639d41282e",
+957535
+],
+"apps/chess/stockfish.js": [
+"e9efe5d7758f5178",
+62385
+],
+"apps/chess/stockfish.wasm": [
+"782f305b7925d9c1",
+366900
+]
+}
+},
+"gllry": {
+"size": 159181,
+"files": {
+"apps/gllry/app.js": [
+"aedc26f163000180",
+38660
+],
+"apps/gllry/apple-touch-icon.png": [
+"599edf69adcc18d1",
+6944
+],
+"apps/gllry/assets/about/profile.jpg": [
+"8850bf1b76e2bfe3",
+76209
+],
+"apps/gllry/fallback-photos.js": [
+"bc503bdccd9514b7",
+2927
+],
+"apps/gllry/favicon.svg": [
+"f0dba1e5ae703a89",
+306
+],
+"apps/gllry/index.html": [
+"47f91fbba8446d9f",
+8809
+],
+"apps/gllry/styles.css": [
+"1e19c045674c777c",
+24623
+],
+"apps/gllry/unsplash-config.js": [
+"3df985b66b219fec",
+703
+]
+}
+},
+"newsletter": {
+"size": 108649,
+"files": {
+"apps/newsletter/apple-touch-icon.png": [
+"22078db18ebc42ce",
+10273
+],
+"apps/newsletter/icon-192.png": [
+"9e2ac70a78cc9bf5",
+10670
+],
+"apps/newsletter/icon-512.png": [
+"dbca0d94541cce42",
+27431
+],
+"apps/newsletter/index.html": [
+"6ec08f84b6741a1c",
+59832
+],
+"apps/newsletter/manifest.webmanifest": [
+"c73fc81a1b322426",
+443
+]
+}
+},
+"shiftboard": {
+"size": 163280,
+"files": {
+"apps/shiftboard/apple-touch-icon.png": [
+"926c061dbf6ae53a",
+8681
+],
+"apps/shiftboard/icon-192.png": [
+"a8c34a659691f181",
+8734
+],
+"apps/shiftboard/icon-512.png": [
+"e869a78a0fe88c75",
+18946
+],
+"apps/shiftboard/index.html": [
+"32aef8b0ba858249",
+126484
+],
+"apps/shiftboard/manifest.webmanifest": [
+"9f16c3649182a132",
+435
+]
+}
+},
+"issueone": {
+"size": 24407243,
+"files": {
+"apps/issueone/data/cities.json": [
+"ff9c85010ba390e4",
+55346
+],
+"apps/issueone/data/example-trip.json": [
+"f1f7669fc15248e0",
+28075
+],
+"apps/issueone/data/land.json": [
+"9ea123c818e55bb4",
+515432
+],
+"apps/issueone/data/photos.json": [
+"b7f438210e9d1975",
+33989
+],
+"apps/issueone/data/rates.json": [
+"9183eedb45787d3f",
+265
+],
+"apps/issueone/fonts/anton-400.ttf": [
+"b814c7c31c771414",
+40160
+],
+"apps/issueone/fonts/barlow-600.ttf": [
+"c7031a72725a5e34",
+43692
+],
+"apps/issueone/fonts/barlow-800.ttf": [
+"fe573d12e108aedc",
+43656
+],
+"apps/issueone/fonts/cormorant-400.ttf": [
+"ab3bcbfe73171e09",
+127868
+],
+"apps/issueone/fonts/cormorant-600.ttf": [
+"084cd8e66072efb3",
+127916
+],
+"apps/issueone/fonts/inter-400.ttf": [
+"6b8792b6b31be102",
+68360
+],
+"apps/issueone/fonts/inter-600.ttf": [
+"cd720a4d84652a3c",
+68612
+],
+"apps/issueone/fonts/newsreader-400.ttf": [
+"22cf9af8aa38ebe5",
+89648
+],
+"apps/issueone/fonts/newsreader-400i.ttf": [
+"abebf3db2789a615",
+99372
+],
+"apps/issueone/fonts/newsreader-600.ttf": [
+"d131b8f8b22b41b2",
+90260
+],
+"apps/issueone/formats.css": [
+"1cfb58ce543bd406",
+52239
+],
+"apps/issueone/icon.svg": [
+"ac31aaa4e0b3d6f9",
+492
+],
+"apps/issueone/img/amsterdam.jpg": [
+"be7eac1f74848505",
+218032
+],
+"apps/issueone/img/angkor.jpg": [
+"6619c367d9ae8b11",
+281506
+],
+"apps/issueone/img/apostles.jpg": [
+"020fd52f3dada6c4",
+211620
+],
+"apps/issueone/img/athens.jpg": [
+"273e65e7782a0c96",
+196023
+],
+"apps/issueone/img/auckland.jpg": [
+"e0764f813e0478c1",
+210202
+],
+"apps/issueone/img/bali.jpg": [
+"6b7cd1321255f118",
+204243
+],
+"apps/issueone/img/bamboo.jpg": [
+"e2cf310ba20cbd80",
+295752
+],
+"apps/issueone/img/bangkok.jpg": [
+"a59d4aaa98ade299",
+300627
+],
+"apps/issueone/img/barcelona.jpg": [
+"7c5280f2538d0094",
+66857
+],
+"apps/issueone/img/belem.jpg": [
+"daceaae878e1c81a",
+158395
+],
+"apps/issueone/img/bondi.jpg": [
+"cc85ce9426d47561",
+212801
+],
+"apps/issueone/img/brooklyn.jpg": [
+"7be57d723f75fa2c",
+250978
+],
+"apps/issueone/img/burano.jpg": [
+"64cfe5813094b957",
+194607
+],
+"apps/issueone/img/caminito.jpg": [
+"f5fe32ec7122fe1e",
+276677
+],
+"apps/issueone/img/capetown.jpg": [
+"53fa19f15a3613a7",
+279709
+],
+"apps/issueone/img/chengdu.jpg": [
+"c71637890da9fafa",
+114096
+],
+"apps/issueone/img/chichen.jpg": [
+"d646a81f1203c6fb",
+250253
+],
+"apps/issueone/img/cradle.jpg": [
+"363d327b20209134",
+301027
+],
+"apps/issueone/img/doges.jpg": [
+"0dff9ff762b07ec8",
+220630
+],
+"apps/issueone/img/dotonbori.jpg": [
+"c9db533d0836123a",
+124635
+],
+"apps/issueone/img/florence.jpg": [
+"e83fd5208cb48ba5",
+124875
+],
+"apps/issueone/img/forbiddencity.jpg": [
+"1590c88d5b257325",
+164076
+],
+"apps/issueone/img/fuji.jpg": [
+"889a3d22d84ecc97",
+76798
+],
+"apps/issueone/img/giza.jpg": [
+"86f6751ce74a5aab",
+197044
+],
+"apps/issueone/img/goldcoast.jpg": [
+"24d4e38d38e4a77f",
+147766
+],
+"apps/issueone/img/grandpalace.jpg": [
+"945b6427268d9fb6",
+197045
+],
+"apps/issueone/img/greatwall.jpg": [
+"c2fc6410ce4608ab",
+387734
+],
+"apps/issueone/img/hagiasophia.jpg": [
+"39c59eb4384023e5",
+225373
+],
+"apps/issueone/img/halong.jpg": [
+"1beca5335f8031dc",
+191229
+],
+"apps/issueone/img/hanoi.jpg": [
+"b8ff748c46fc1d09",
+281993
+],
+"apps/issueone/img/hoian.jpg": [
+"34ff9c1c32832ed4",
+267240
+],
+"apps/issueone/img/hongkong.jpg": [
+"5194daf11de7bab6",
+344583
+],
+"apps/issueone/img/istanbul.jpg": [
+"c2d6d83e4afcf7c7",
+336721
+],
+"apps/issueone/img/junk.jpg": [
+"a69f83bf0a60b76b",
+198667
+],
+"apps/issueone/img/kinkakuji.jpg": [
+"3c8c3606ee79b437",
+303221
+],
+"apps/issueone/img/liberty.jpg": [
+"a08dc64d5a6d2e52",
+196138
+],
+"apps/issueone/img/lijiang.jpg": [
+"0807ecc7b6e36631",
+237405
+],
+"apps/issueone/img/lisbon.jpg": [
+"fe1f177aa987eca0",
+269309
+],
+"apps/issueone/img/london.jpg": [
+"5eabc0b1373cb61b",
+166405
+],
+"apps/issueone/img/louvre.jpg": [
+"18f1555dc3de6fbc",
+213805
+],
+"apps/issueone/img/machupicchu.jpg": [
+"e8343a1c5cc801e5",
+178574
+],
+"apps/issueone/img/marrakech.jpg": [
+"5e7ce01099707adc",
+311201
+],
+"apps/issueone/img/matterhorn.jpg": [
+"3024188e58829db5",
+67461
+],
+"apps/issueone/img/melbourne.jpg": [
+"dcc485110bfcde55",
+64185
+],
+"apps/issueone/img/milford.jpg": [
+"5d1170200d5f0b30",
+222728
+],
+"apps/issueone/img/moraine.jpg": [
+"43aa3b85b03e8c3e",
+189085
+],
+"apps/issueone/img/newyork.jpg": [
+"a73132b58fe65bc4",
+213882
+],
+"apps/issueone/img/osaka.jpg": [
+"6c4a66fff8f627b3",
+304220
+],
+"apps/issueone/img/osakacastle.jpg": [
+"03534e22f86774fc",
+198408
+],
+"apps/issueone/img/paine.jpg": [
+"b8b474ea6498588f",
+172117
+],
+"apps/issueone/img/panda.jpg": [
+"22202949f86e7b01",
+305009
+],
+"apps/issueone/img/pantheon.jpg": [
+"a443cd5a9c014b1a",
+232668
+],
+"apps/issueone/img/paris.jpg": [
+"19d0989ebdccd6f4",
+147028
+],
+"apps/issueone/img/parkguell.jpg": [
+"2e1d42d12c449294",
+222728
+],
+"apps/issueone/img/phiphi.jpg": [
+"e500c3c8c2e92e91",
+239121
+],
+"apps/issueone/img/pontevecchio.jpg": [
+"0a809fb55937f2e7",
+116782
+],
+"apps/issueone/img/prague.jpg": [
+"8a2245cfab9278c1",
+303912
+],
+"apps/issueone/img/queenstown.jpg": [
+"725c0ff24e9fab3a",
+149520
+],
+"apps/issueone/img/redentor.jpg": [
+"d1cd3b620c966a14",
+109678
+],
+"apps/issueone/img/rialto.jpg": [
+"f3e9303db5cbced8",
+238714
+],
+"apps/issueone/img/riceterraces.jpg": [
+"b5089298d8e535c2",
+358541
+],
+"apps/issueone/img/rio.jpg": [
+"44f4f2d3f3d3be9b",
+222613
+],
+"apps/issueone/img/rome.jpg": [
+"ff52d5d3652b1f8d",
+356479
+],
+"apps/issueone/img/sacrecoeur.jpg": [
+"cd49dccc351300f6",
+174369
+],
+"apps/issueone/img/sagrada.jpg": [
+"0ee3d500870c48e7",
+154549
+],
+"apps/issueone/img/saigon.jpg": [
+"74f37271516473bd",
+316010
+],
+"apps/issueone/img/saigonnight.jpg": [
+"ed8450df8ac4000e",
+270691
+],
+"apps/issueone/img/sanfrancisco.jpg": [
+"739b2c49a2c80244",
+245531
+],
+"apps/issueone/img/santorini.jpg": [
+"73665924cf6032f7",
+215585
+],
+"apps/issueone/img/saopaulo.jpg": [
+"2ca4fcd7a929aa01",
+219793
+],
+"apps/issueone/img/sensoji.jpg": [
+"8b596fb655bd5b4e",
+118740
+],
+"apps/issueone/img/seoul.jpg": [
+"cdff12417394db4d",
+195520
+],
+"apps/issueone/img/serengeti.jpg": [
+"e4ceca5e14a2440c",
+138871
+],
+"apps/issueone/img/shanghai.jpg": [
+"9a361f9b456524e3",
+169622
+],
+"apps/issueone/img/shibuya.jpg": [
+"1f0f8c208e6be676",
+235241
+],
+"apps/issueone/img/singapore.jpg": [
+"cfe34a48c47266c5",
+229494
+],
+"apps/issueone/img/skogafoss.jpg": [
+"b06ae71e7feb7a50",
+202832
+],
+"apps/issueone/img/sounion.jpg": [
+"7eba46ae2414babd",
+176558
+],
+"apps/issueone/img/stpeters.jpg": [
+"aaa6a20d5856baf6",
+129236
+],
+"apps/issueone/img/summerpalace.jpg": [
+"ceb32a373e781b24",
+281514
+],
+"apps/issueone/img/supertrees.jpg": [
+"9a2a0f578836ffe1",
+431596
+],
+"apps/issueone/img/sydney.jpg": [
+"49ca86135cd113d2",
+161383
+],
+"apps/issueone/img/tajmahal.jpg": [
+"8f1e856bb187ec59",
+176906
+],
+"apps/issueone/img/terracotta.jpg": [
+"167f7a970eb919d9",
+89184
+],
+"apps/issueone/img/todaiji.jpg": [
+"973d8ed3864d4c2c",
+244153
+],
+"apps/issueone/img/tokyo.jpg": [
+"526913a7e9662593",
+254016
+],
+"apps/issueone/img/torii.jpg": [
+"4835af73c23fb82b",
+260224
+],
+"apps/issueone/img/towerbridge.jpg": [
+"23513758b1f25993",
+245846
+],
+"apps/issueone/img/trevi.jpg": [
+"4e120ec9aa3b6347",
+197536
+],
+"apps/issueone/img/uluru.jpg": [
+"2b45a3e7b504eb67",
+209899
+],
+"apps/issueone/img/uluwatu.jpg": [
+"655c19bcb317cad5",
+257818
+],
+"apps/issueone/img/venice.jpg": [
+"531fa22084ecfa89",
+193974
+],
+"apps/issueone/img/yasaka.jpg": [
+"8917a078046c2236",
+225985
+],
+"apps/issueone/img/zhangjiajie.jpg": [
+"cee831414cbb5158",
+630798
+],
+"apps/issueone/index.html": [
+"17ebd068ce207eda",
+25027
+],
+"apps/issueone/js/app.js": [
+"03a8220830a4481c",
+70107
+],
+"apps/issueone/js/art.js": [
+"673988c48b6654db",
+12620
+],
+"apps/issueone/js/brand.js": [
+"3d7a9a7e3ab526ba",
+2986
+],
+"apps/issueone/js/core.js": [
+"3f6c278e84dbb4db",
+39399
+],
+"apps/issueone/js/pdf.js": [
+"379a8dbb79c9a4dd",
+8279
+],
+"apps/issueone/js/planner.js": [
+"ff221edbb783ad59",
+36252
+],
+"apps/issueone/js/prices.js": [
+"a18d5d2b41ac4218",
+18844
+],
+"apps/issueone/js/render.js": [
+"84c21a8b3c9f7cd7",
+48172
+],
+"apps/issueone/lib/jspdf.umd.min.js": [
+"98ccf17aa10c20bb",
+364463
+],
+"apps/issueone/lib/pdf.min.js": [
+"5b5799e6f8c68066",
+320004
+],
+"apps/issueone/lib/pdf.worker.min.js": [
+"feabdf309770ed24",
+1087212
+],
+"apps/issueone/magazine.css": [
+"bba303b5e5f84246",
+14271
+]
+}
+},
+"photoeditor": {
+"size": 106444260,
+"files": {
+"apps/photoeditor/LICENSES.txt": [
+"d1bf0bbdfe512cc7",
+32644
+],
+"apps/photoeditor/ai/cut.js": [
+"7644fc5ee1e5b6dd",
+4998928
+],
+"apps/photoeditor/ai/fill.js": [
+"3d005e3ea2cfb843",
+8117349
+],
+"apps/photoeditor/ai/hear1.js": [
+"cb691b538cd06ce4",
+25562774
+],
+"apps/photoeditor/ai/hear2.js": [
+"80a8430ca1749f22",
+24988674
+],
+"apps/photoeditor/ai/hear3.js": [
+"df3088b14a0ffb50",
+24988674
+],
+"apps/photoeditor/ai/hear4.js": [
+"88eda6304c2b0f55",
+315702
+],
+"apps/photoeditor/ai/hearing.js": [
+"4303be08966ff68d",
+80276
+],
+"apps/photoeditor/ai/see.js": [
+"b20317b3df55247c",
+7264024
+],
+"apps/photoeditor/ai/worker.js": [
+"4bf8a5480b730d15",
+74561
+],
+"apps/photoeditor/app.js": [
+"426fe220ab82175f",
+4065110
+],
+"apps/photoeditor/index.html": [
+"dc62ffc8e435bcad",
+993
+],
+"apps/photoeditor/libraw.wasm": [
+"952ad840b341a420",
+1385126
+],
+"apps/photoeditor/motion/runtime1.js": [
+"a221bbca5194bb55",
+4569425
+]
+}
+},
+"legends": {
+"size": 9700000
+}
+}
