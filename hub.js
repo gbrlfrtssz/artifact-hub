@@ -34,64 +34,90 @@ if (!H.offline) {
 // Files are kept by their hash, so an update only downloads what changed and a stopped download continues.
 async function offline() {
   if (!('serviceWorker' in navigator) || !('caches' in window)) { say('This browser cannot save the projects offline'); return; }
-  const base = new URL('.', location.href), cache = await caches.open('artifacthub'), mark = (id) => new URL('__saved/' + id, base).href;
+  const base = new URL('.', location.href), cache = await caches.open('artifacthub'), mark = (id) => new URL('__saved/' + id, base).href, wait = (ms) => new Promise((r) => setTimeout(r, ms));
   const paint = (id, f) => { for (const a of document.querySelectorAll(`[data-pack="${id}"]`)) a.style.setProperty('--p', Math.round(f * 100) + '%'); };
   const saved = async (id) => { const r = await cache.match(mark(id)); return r ? r.json() : null; };
   const kept = items.filter((p) => p.pack), ids = [...new Set(kept.map((p) => p.pack))], ready = {};
   for (const id of ids) { ready[id] = id === 'legends' ? !!(await navigator.serviceWorker.getRegistration(new URL('../legends/', base).href))?.active : !!(await saved(id)); paint(id, ready[id] ? 1 : 0); }
-  const allReady = () => ids.every((id) => ready[id]);
-  await navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' });
-  if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
+  const allReady = () => ids.every((id) => ready[id]), when = (t) => new Date(t).toLocaleString('en-AU', { day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
+  const version = () => { const t = store.get('artifacthub_built'); return t ? `. Version from ${when(t)}` : ''; };
+  let busy = false, moved = Date.now(), hidden = 0; const live = new Set();
 
-  let packs; try { packs = await (await fetch('packs.json', { cache: 'no-store' })).json(); } catch { say(allReady() ? kept.length < items.length ? 'Offline. Everything opens except the links to Claude' : 'Offline. Everything here still opens' : 'Offline. Projects in colour open, the grey ones need internet first'); return; }
-  const had = allReady(), size = Object.fromEntries(ids.map((id) => [id, packs[id]?.size || 0])), total = ids.reduce((n, id) => n + size[id], 0), got = {};
-  const mb = (n) => Math.max(1, Math.round(n / 1e6)); let paused = false, wake = null;
+  // A new version of the Hub itself shows at once, not only the next time it opens. Saved files are not downloaded again.
+  if (navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', () => location.reload(), { once: true });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+  if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
+  // Keeps the screen on while downloading. A download that died while the app was in the background starts again.
+  const awake = () => { if (busy) navigator.wakeLock?.request('screen').catch(() => {}); };
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { hidden = Date.now(); return; }
+    if (busy) { awake(); if (Date.now() - moved > 5000) for (const c of live) c.abort(); } else if (Date.now() - hidden > 60000 && navigator.onLine) location.reload();
+  });
+
+  let packs; try { packs = await (await fetch('packs.json', { cache: 'no-store', signal: AbortSignal.timeout?.(15000) })).json(); } catch { say(allReady() ? (kept.length < items.length ? 'Offline. Everything opens except the links to Claude' : 'Offline. Everything here still opens') + version() : 'Offline. Projects in colour open, the grey ones need internet first'); return; }
+  const list = ids.filter((id) => packs[id]), had = allReady(), size = Object.fromEntries(list.map((id) => [id, packs[id].size])), total = list.reduce((n, id) => n + size[id], 0), got = {};
+  let paused = false, wake = null;
   const step = (id, f) => {
-    got[id] = f * size[id]; if (!ready[id]) paint(id, f);
-    const n = ids.reduce((s, i) => s + (got[i] || 0), 0); $('line').style.transform = `scaleX(${n / total})`;
-    if (!paused) say(`${had ? 'Updating' : 'Saving for offline'}: ${mb(n)} of ${mb(total)} MB`);
+    moved = Date.now(); got[id] = f * size[id]; if (!ready[id]) paint(id, f);
+    const n = list.reduce((s, i) => s + (got[i] || 0), 0); $('line').style.transform = `scaleX(${n / total})`;
+    if (!paused) say(`${had ? 'Updating' : 'Saving for offline'}: ${Math.round(n / 1e6)} of ${Math.round(total / 1e6)} MB`);
   };
   $('hold').onclick = () => { paused = !paused; $('hold').textContent = paused ? 'Resume' : 'Pause'; if (paused) say('Paused. Projects in colour already work offline'); else if (wake) wake(); };
   const gate = async () => { while (paused) await new Promise((r) => { wake = r; }); };
 
+  // One file, counted as it arrives. With nothing new for 20 seconds it starts again, up to 5 times in a row.
+  const download = async (url, count) => {
+    for (let tries = 0; ; tries++) {
+      const c = new AbortController(); let n = 0, timer; const alive = () => { clearTimeout(timer); timer = setTimeout(() => c.abort(), 20000); }; live.add(c);
+      try {
+        alive(); const r = await fetch(url, { cache: 'no-cache', signal: c.signal }); if (!r.ok) throw new Error(url + ' ' + r.status);
+        const parts = [], read = r.body.getReader(); for (let x; !(x = await read.read()).done;) { alive(); parts.push(x.value); n += x.value.length; count(x.value.length); }
+        return { blob: new Blob(parts), type: r.headers.get('content-type') || 'application/octet-stream' };
+      } catch (e) { count(-n); if (n > 1e6) tries = Math.min(tries, 1); if (tries >= 4) throw e; await wait(document.hidden ? 3000 : 800 * (tries + 1)); } finally { clearTimeout(timer); live.delete(c); }
+    }
+  };
   const save = async (id) => {
-    const want = packs[id].files, old = (await saved(id)) || {}, list = Object.entries(want); let n = 0;
-    const same = list.length === Object.keys(old).length && list.every(([f, [h]]) => old[f] === h);
+    const want = packs[id].files, old = (await saved(id)) || {}, all = Object.entries(want); let n = 0;
+    const same = all.length === Object.keys(old).length && all.every(([f, [h]]) => old[f] === h), count = (b) => { n += b; step(id, Math.min(1, n / size[id])); };
     if (!same) {
-      const queue = [...list], one = async () => {
+      const one = async (queue) => {
         for (let x; (x = queue.shift());) {
           await gate(); const [f, [h, bytes]] = x, url = new URL(f, base); url.search = 'h=' + h;
-          if (!(await cache.match(url.href))) {
-            let r; for (let t = 0; ; t++) { try { r = await fetch(url.href, { cache: 'no-cache' }); if (!r.ok) throw new Error(f + ' ' + r.status); break; } catch (e) { if (t > 1) throw e; await new Promise((k) => setTimeout(k, 1500 * (t + 1))); } }
-            const body = await r.arrayBuffer(), sum = [...new Uint8Array(await crypto.subtle.digest('SHA-256', body))].map((b) => b.toString(16).padStart(2, '0')).join('');
-            if (!sum.startsWith(h)) throw new Error('old copy of ' + f);
-            await cache.put(url.href, new Response(body, { headers: { 'content-type': r.headers.get('content-type') || 'application/octet-stream' } }));
-          }
-          n += bytes; step(id, n / packs[id].size);
+          if (await cache.match(url.href)) { count(bytes); continue; }
+          const { blob, type } = await download(url.href, count), sum = [...new Uint8Array(await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()))].map((b) => b.toString(16).padStart(2, '0')).join('');
+          if (!sum.startsWith(h)) throw new Error('late'); // GitHub still sends the previous file
+          await cache.put(url.href, new Response(blob, { headers: { 'content-type': type } }));
         }
       };
-      await Promise.all([one(), one(), one()]);
-      await cache.put(mark(id), new Response(JSON.stringify(Object.fromEntries(list.map(([f, [h]]) => [f, h]))), { headers: { 'content-type': 'application/json' } }));
+      const small = all.filter((x) => x[1][1] < 3e6); await Promise.all([one(small), one(small), one(small)]); await one(all.filter((x) => x[1][1] >= 3e6)); // big files one by one: easier on a phone's memory
+      await cache.put(mark(id), new Response(JSON.stringify(Object.fromEntries(all.map(([f, [h]]) => [f, h]))), { headers: { 'content-type': 'application/json' } }));
       for (const [f, h] of Object.entries(old)) if (want[f]?.[0] !== h) { const u = new URL(f, base); u.search = 'h=' + h; await cache.delete(u.href); }
     }
     ready[id] = true; paint(id, 1); step(id, 1); return !same;
   };
   // The Legends games keep their own offline copy at /legends/, so the Hub only has to start it.
   const legends = async () => {
-    const hear = (e) => { const m = e.data || {}; if (m.of && !ready.legends) step('legends', m.n / m.of); };
-    navigator.serviceWorker.addEventListener('message', hear); navigator.serviceWorker.startMessages?.();
-    const url = new URL('../legends/', base).href, reg = await navigator.serviceWorker.register(url + 'sw.js', { scope: url, updateViaCache: 'none' });
-    if (reg.active) await reg.update().catch(() => {});
+    const id = 'legends', url = new URL('../legends/', base).href; let beat = Date.now();
+    navigator.serviceWorker.addEventListener('message', (e) => { const m = e.data || {}; if (m.of && busy) { beat = Date.now(); step(id, m.n / m.of); } }); navigator.serviceWorker.startMessages?.();
+    const reg = await navigator.serviceWorker.register(url + 'sw.js', { scope: url, updateViaCache: 'none' });
+    if (reg.active) await Promise.race([reg.update().catch(() => {}), wait(15000)]);
     const w = reg.installing || reg.waiting;
-    if (w) await new Promise((ok, no) => { const c = () => { if (w.state === 'activated') ok(); if (w.state === 'redundant') no(new Error('legends')); }; w.addEventListener('statechange', c); c(); });
-    ready.legends = true; paint('legends', 1); step('legends', 1); return !!w;
+    if (w) await new Promise((ok, no) => { const t = setInterval(() => { if (Date.now() - beat > 60000) { clearInterval(t); no(new Error('legends stopped')); } }, 5000), c = () => { if (w.state === 'activated') { clearInterval(t); ok(); } if (w.state === 'redundant') { clearInterval(t); no(new Error('legends')); } }; w.addEventListener('statechange', c); c(); });
+    ready[id] = true; paint(id, 1); step(id, 1); return !!w;
   };
 
   // Projects that left the Hub free their space.
   for (const r of await cache.keys()) { const m = r.url.slice(base.href.length).match(/^(?:apps|__saved)\/([^/?]+)/); if (m && !packs[m[1]]) await cache.delete(r); }
-  let changed = false, failed = 0; if (!had) $('hold').hidden = false;
-  for (const id of ids.sort((a, b) => size[a] - size[b])) { try { if (await (id === 'legends' ? legends() : save(id))) changed = true; } catch (e) { console.warn(e); failed++; if (/quota/i.test(e.name + e.message)) { say('This device is out of space. Projects in colour work offline'); $('hold').hidden = true; return; } } }
-  $('hold').hidden = true; if (!failed) $('line').classList.add('done');
-  say(failed ? (allReady() ? 'Saved projects open offline. Part of the update will come next time' : 'Some projects could not be saved. Open the Hub again with internet') : had && changed ? `Updated. ${kept.length} projects open offline` : `${kept.length === items.length ? 'All ' : ''}${kept.length} projects open offline`);
+  let changed = false; const failed = []; busy = true; awake(); if (!had) $('hold').hidden = false;
+  const run = async (id) => { try { if (await (id === 'legends' ? legends() : save(id))) changed = true; } catch (e) { console.warn(id, e); failed.push(e); } };
+  await Promise.all([list.includes('legends') && run('legends'), (async () => { for (const id of list.filter((x) => x !== 'legends').sort((a, b) => size[a] - size[b])) await run(id); })()]);
+  busy = false; $('hold').hidden = true;
+  if (failed.length) {
+    const text = failed.map((e) => e.name + e.message).join(' ');
+    say(/quota/i.test(text) ? 'This device is out of space. Projects in colour work offline' : /late/.test(text) ? 'The new version is still arriving. Try again in a few minutes' : 'The download stopped. What was saved is kept, so it continues from there');
+    $('hold').textContent = 'Try again'; $('hold').onclick = () => location.reload(); $('hold').hidden = false; return;
+  }
+  $('line').classList.add('done'); if (packs._built) store.set('artifacthub_built', packs._built);
+  say(`${had && changed ? 'Updated. ' : ''}${kept.length} projects open offline${version()}`);
 }
 }

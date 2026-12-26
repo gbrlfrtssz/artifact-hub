@@ -152,8 +152,12 @@
 }
 },
 "issueone": {
-"size": 24407243,
+"size": 24467715,
 "files": {
+"apps/issueone/apple-touch-icon.png": [
+"5904c6c5275b94a2",
+4164
+],
 "apps/issueone/data/cities.json": [
 "ff9c85010ba390e4",
 55346
@@ -173,6 +177,10 @@
 "apps/issueone/data/rates.json": [
 "9183eedb45787d3f",
 265
+],
+"apps/issueone/favicon.svg": [
+"e7e5da6c6046f446",
+612
 ],
 "apps/issueone/fonts/anton-400.ttf": [
 "b814c7c31c771414",
@@ -218,9 +226,17 @@
 "1cfb58ce543bd406",
 52239
 ],
+"apps/issueone/icon-192.png": [
+"d77e51768db5454f",
+4292
+],
+"apps/issueone/icon-512.png": [
+"00d006dbbcf899e3",
+13399
+],
 "apps/issueone/icon.svg": [
-"ac31aaa4e0b3d6f9",
-492
+"b43efa5f3135afdc",
+893
 ],
 "apps/issueone/img/amsterdam.jpg": [
 "be7eac1f74848505",
@@ -599,12 +615,12 @@
 630798
 ],
 "apps/issueone/index.html": [
-"17ebd068ce207eda",
-25027
+"796173c7acc77c8a",
+25374
 ],
 "apps/issueone/js/app.js": [
-"03a8220830a4481c",
-70107
+"319a5243de71a87d",
+70128
 ],
 "apps/issueone/js/art.js": [
 "673988c48b6654db",
@@ -649,6 +665,10 @@
 "apps/issueone/magazine.css": [
 "bba303b5e5f84246",
 14271
+],
+"apps/issueone/thumb.png": [
+"3183f9a53472e3ec",
+37236
 ]
 }
 },
@@ -723,5 +743,6 @@
 },
 "legends": {
 "size": 9700000
-}
+},
+"_built": "2026-12-26T03:22:09+00:00"
 }

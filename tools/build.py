@@ -6,7 +6,7 @@
 
 photoeditor is copied from ../photoeditor-pages, a checkout of that repository's gh-pages branch.
 Each project's own repository is the source: never edit a project only in apps/."""
-import hashlib, json, os, re, shutil, subprocess, sys
+import datetime, hashlib, json, os, re, shutil, subprocess, sys
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 # id: (clone folder, files not copied, files copied but not saved offline)
 APPS = {
@@ -50,9 +50,11 @@ for app, (_, _, later) in APPS.items():
     fs = [f for f in files('apps/' + app) if not re.search(later, f[len(f'apps/{app}/'):])]
     packs[app] = {'size': sum(map(os.path.getsize, fs)), 'files': {f: [digest(f), os.path.getsize(f)] for f in fs}}
 packs['legends'] = {'size': 9700000}  # saved by /legends/sw.js; the size is only for the progress line
+packs['_built'] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')  # shown on the Hub as the version
 json.dump(packs, open('packs.json', 'w'), indent=0)
 shell = {f: digest(f) for f in ['index.html', 'projects.js', 'hub.js', 'back.js', 'standalone.js', 'manifest.webmanifest', 'icon.png', 'icon-app.png'] + files('img') + files('fonts') + files('lib')}
 v = hashlib.sha256(json.dumps(shell).encode()).hexdigest()[:12]
 open('sw.js', 'w').write(open('tools/sw.template.js').read().replace('__VERSION__', v).replace('__FILES__', json.dumps(shell)))
-for k, p in packs.items(): print(k, round(p['size'] / 1e6, 1), 'MB')
+for k, p in packs.items():
+    if k != '_built': print(k, round(p['size'] / 1e6, 1), 'MB')
 print('shell', len(shell), 'files, version', v)
