@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#2E9E4F"/>
+  <path d="M0 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M180 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M360 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M540 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M720 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M900 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M1080 0h90l-120 420h-90z" fill="#38B05D"/>
+  <path d="M150 0 30 420M724 0 604 420" stroke="#fff" stroke-width="7" opacity=".85"/>
+  <path d="M150 176h120" stroke="#F5B51E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M110 226h130" stroke="#F5B51E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M160 276h90" stroke="#F5B51E" stroke-width="14" stroke-linecap="round"/>
+  <g transform="rotate(-24 440 214)">
+    <path d="M262 214C300 112 580 112 618 214 580 316 300 316 262 214Z" fill="#fff" class="o"/>
+    <path d="M300 262C360 305 520 305 580 262 520 285 360 285 300 262Z" fill="#CFD6E2"/>
+    <clipPath id="f">
+      <path d="M262 214C300 112 580 112 618 214 580 316 300 316 262 214Z"/>
+    </clipPath>
+    <g clip-path="url(#f)" fill="none">
+      <path d="M322 120q30 94 0 188M558 120q-30 94 0 188" stroke="#15151B" stroke-width="44"/>
+      <path d="M322 120q30 94 0 188M558 120q-30 94 0 188" stroke="#34AEE3" stroke-width="27"/>
+    </g>
+    <path d="M262 214C300 112 580 112 618 214 580 316 300 316 262 214Z" fill="none" class="o"/>
+    <path d="M384 214h112M404 194v40M440 194v40M476 194v40" class="o" fill="none"/>
+  </g>
+</svg>

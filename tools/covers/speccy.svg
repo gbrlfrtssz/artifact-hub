@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#8ED3F4"/>
+  <circle cx="690" cy="86" r="46" fill="#FFE27A"/>
+  <path d="M0 336q422-34 844 0v84H0z" fill="#3FAE58" class="o"/>
+  <rect x="196" y="150" width="24" height="202" rx="12" fill="#fff" class="o"/>
+  <rect x="188" y="278" width="40" height="80" rx="9" fill="#1E56B0" class="o"/>
+  <rect x="326" y="30" width="24" height="322" rx="12" fill="#fff" class="o"/>
+  <rect x="318" y="278" width="40" height="80" rx="9" fill="#1E56B0" class="o"/>
+  <rect x="494" y="30" width="24" height="322" rx="12" fill="#fff" class="o"/>
+  <rect x="486" y="278" width="40" height="80" rx="9" fill="#1E56B0" class="o"/>
+  <rect x="624" y="150" width="24" height="202" rx="12" fill="#fff" class="o"/>
+  <rect x="616" y="278" width="40" height="80" rx="9" fill="#1E56B0" class="o"/>
+  <g transform="rotate(-38 422 178)">
+    <path d="M288 178C308 84 536 84 556 178 536 272 308 272 288 178Z" fill="#D8322A" class="o"/>
+    <path d="M318 226c60 40 150 40 206 0-60 22-146 22-206 0Z" fill="#A41F1A"/>
+    <path
+      d="M322 138c24-22 56-28 82-28"
+      stroke="#F58A80"
+      stroke-width="11"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <path
+      d="M370 178h104M390 160v36M422 160v36M454 160v36"
+      stroke="#fff"
+      stroke-width="10"
+      stroke-linecap="round"
+    />
+  </g>
+</svg>

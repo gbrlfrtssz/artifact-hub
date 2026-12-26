@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#6D74F2"/>
+  <path d="M146 176h46L-328 420h-150z" fill="#434AC8"/>
+  <path d="M192 176h46L-178 420h-150z" fill="#7F86F5"/>
+  <path d="M238 176h46L-28 420h-150z" fill="#434AC8"/>
+  <path d="M284 176h46L122 420h-150z" fill="#7F86F5"/>
+  <path d="M330 176h46L272 420h-150z" fill="#434AC8"/>
+  <path d="M376 176h46L422 420h-150z" fill="#7F86F5"/>
+  <path d="M422 176h46L572 420h-150z" fill="#434AC8"/>
+  <path d="M468 176h46L722 420h-150z" fill="#7F86F5"/>
+  <path d="M514 176h46L872 420h-150z" fill="#434AC8"/>
+  <path d="M560 176h46L1022 420h-150z" fill="#7F86F5"/>
+  <path d="M606 176h46L1172 420h-150z" fill="#434AC8"/>
+  <path d="M652 176h46L1322 420h-150z" fill="#7F86F5"/>
+  <path d="M0 176h844v244H0z" fill="#6D74F2" opacity=".28"/>
+  <g transform="translate(228 14) scale(.78)">
+    <path
+      d="
+        M150 398C150 300 226 262 214 200c-30 34-60 30-78 66-18 22-64 6-66-22 4-46 60-90 74-134-2-24 0-52
+        12-82l44 46c110-8 186 70 178 200-4 60-8 90-10 124z"
+      fill="#fff"
+      class="o"
+    />
+    <path d="M300 104c56 60 60 160 44 288" stroke="#C6CAF8" stroke-width="22" fill="none"/>
+    <circle cx="196" cy="122" r="15" fill="#15151B"/>
+    <circle cx="96" cy="236" r="7" fill="#15151B"/>
+    <rect x="112" y="392" width="296" height="54" rx="18" fill="#FFC72C" class="o"/>
+  </g>
+  <path
+    d="M566 300C610 210 640 170 694 128"
+    fill="none"
+    stroke="#3EE0A1"
+    stroke-width="22"
+    stroke-linecap="round"
+  />
+  <path d="M728 92l-14 76-56-54z" fill="#3EE0A1"/>
+</svg>

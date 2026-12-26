@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#6A35C9"/>
+  <defs>
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="11" cy="11" r="4.6" fill="#5526AC"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="844" height="420" fill="url(#d)"/>
+  <rect x="222" y="26" width="400" height="236" rx="22" fill="#fff" class="o"/>
+  <rect x="296" y="62" width="252" height="200" fill="none" stroke="#E4622B" stroke-width="11"/>
+  <g stroke="#fff" stroke-width="10" fill="none" stroke-linejoin="round">
+    <path
+      d="
+        M322 292l28 128M522 292l-28 128M372 292l46 128M472 292l-46 128M422 292l-60 80M422 292l60 80M330 340
+        h184"
+    />
+  </g>
+  <g transform="translate(422 176) rotate(16)">
+    <circle r="104" fill="#F57F26" class="o"/>
+    <path
+      d="M-104 0h208M0-104v208M-74-73C-28-36-28 36-74 73M74-73C28-36 28 36 74 73"
+      fill="none"
+      class="o"
+    />
+    <path
+      d="M-66-46a82 82 0 0 1 30-28"
+      stroke="#FFC08A"
+      stroke-width="11"
+      fill="none"
+      stroke-linecap="round"
+    />
+  </g>
+  <rect x="296" y="272" width="252" height="30" rx="15" fill="#F4631E" class="o"/>
+</svg>

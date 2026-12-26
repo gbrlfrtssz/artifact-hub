@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <rect width="844" height="420" fill="#ECEAE4"/>
+  <rect y="352" width="844" height="68" fill="#D9D5CB"/>
+  <rect x="318" y="60" width="224" height="272" fill="#000" opacity=".13"/>
+  <rect x="310" y="48" width="224" height="272" fill="#1B1B1C"/>
+  <rect x="319" y="57" width="206" height="254" fill="#fff"/>
+  <clipPath id="l1">
+    <rect x="345" y="83" width="154" height="202"/>
+  </clipPath>
+  <g clip-path="url(#l1)">
+    <rect x="345" y="83" width="154" height="202" fill="#F4B183"/>
+    <circle cx="449.72" cy="151.68" r="20.02" fill="#FFF1D0"/>
+    <path
+      d="M345 228.44l49.28 -60.599999999999994 40.04 40.400000000000006 27.72 -24.24 36.96 44.44V285H345z"
+      fill="#B7685A"
+    />
+    <path
+      d="M345 256.72q46.199999999999996 -40.400000000000006 92.39999999999999 -8.08t61.6 -6.06V285H345z"
+      fill="#2C3A4F"
+    />
+  </g>
+  <rect x="106" y="104" width="168" height="184" fill="#000" opacity=".13"/>
+  <rect x="98" y="92" width="168" height="184" fill="#1B1B1C"/>
+  <rect x="107" y="101" width="150" height="166" fill="#fff"/>
+  <clipPath id="l2">
+    <rect x="126" y="120" width="112" height="128"/>
+  </clipPath>
+  <g clip-path="url(#l2)">
+    <rect x="126" y="120" width="112" height="128" fill="#A9C9DB"/>
+    <circle cx="202.16000000000003" cy="163.52" r="14.56" fill="#fff"/>
+    <path d="M126 212.16l35.84 -38.4 29.12 25.6 20.16 -15.36 26.88 28.16V248H126z" fill="#5F8CA6"/>
+    <path
+      d="M126 230.07999999999998q33.6 -25.6 67.2 -5.12t44.800000000000004 -3.84V248H126z"
+      fill="#1F4358"
+    />
+  </g>
+  <rect x="586" y="104" width="168" height="184" fill="#000" opacity=".13"/>
+  <rect x="578" y="92" width="168" height="184" fill="#1B1B1C"/>
+  <rect x="587" y="101" width="150" height="166" fill="#fff"/>
+  <clipPath id="l3">
+    <rect x="606" y="120" width="112" height="128"/>
+  </clipPath>
+  <g clip-path="url(#l3)">
+    <rect x="606" y="120" width="112" height="128" fill="#D8D8D8"/>
+    <circle cx="682.16" cy="163.52" r="14.56" fill="#fff"/>
+    <path d="M606 212.16l35.84 -38.4 29.12 25.6 20.16 -15.36 26.88 28.16V248H606z" fill="#8A8A8A"/>
+    <path
+      d="M606 230.07999999999998q33.6 -25.6 67.2 -5.12t44.800000000000004 -3.84V248H606z"
+      fill="#262626"
+    />
+  </g>
+  <text
+    x="422"
+    y="398"
+    text-anchor="middle"
+    font-family="Cormorant Garamond"
+    font-style="italic"
+    font-weight="500"
+    font-size="42"
+    fill="#1B1B1C"
+  >Gllry</text>
+</svg>

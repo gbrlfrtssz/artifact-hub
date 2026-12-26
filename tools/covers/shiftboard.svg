@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#FFEFD3"/>
+  <defs>
+    <pattern id="d" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(20)">
+      <circle cx="11" cy="11" r="4.6" fill="#F9DEAF"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="844" height="420" fill="url(#d)"/>
+  <g transform="translate(296 150) rotate(-8)">
+    <rect x="-120" y="-76" width="240" height="152" rx="22" fill="#fff" class="o"/>
+    <path d="M-120-34v-20a22 22 0 0 1 22-22H98a22 22 0 0 1 22 22v20z" fill="#93001C" class="o"/>
+    <text y="38" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="58" fill="#15151B">11:00</text>
+  </g>
+  <g transform="translate(548 270) rotate(6)">
+    <rect x="-120" y="-76" width="240" height="152" rx="22" fill="#fff" class="o"/>
+    <path d="M-120-34v-20a22 22 0 0 1 22-22H98a22 22 0 0 1 22 22v20z" fill="#1F7A5C" class="o"/>
+    <text y="38" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="58" fill="#15151B">16:30</text>
+  </g>
+  <circle cx="422" cy="210" r="62" fill="#FFC72C" class="o"/>
+  <path
+    d="M388 194h62l-18-18M456 226h-62l18 18"
+    fill="none"
+    stroke="#15151B"
+    stroke-width="11"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#F9DADD"/>
+  <circle cx="422" cy="230" r="190" fill="#F3BFC5"/>
+  <path
+    d="
+      M422 176C360 138 270 134 190 152v204c80-18 170-14 232 24 62-38 152-42 232-24V152c-80-18-170-14-232 24Z"
+    fill="#fff"
+    class="o"
+  />
+  <path d="M422 176v204" class="o"/>
+  <path
+    d="M228 206c44-8 104-6 150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M228 244c44-8 104-6 150 10"
+    stroke="#FFD84D"
+    stroke-width="24"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M228 244c44-8 104-6 150 10"
+    stroke="#5B606C"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M228 282c44-8 104-6 150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M228 320c44-8 104-6 150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M616 206c-44-8-104-6-150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M616 244c-44-8-104-6-150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M616 282c-44-8-104-6-150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path
+    d="M616 320c-44-8-104-6-150 10"
+    stroke="#D3D6DD"
+    stroke-width="11"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <path d="M346 104v44c30 26 122 26 152 0v-44" fill="#A30D24" class="o"/>
+  <path d="M422 30 592 88 422 146 252 88Z" fill="#CF1D35" class="o"/>
+  <path d="M422 88l134 16v66" fill="none" class="o"/>
+  <circle cx="556" cy="180" r="14" fill="#FFC72C" class="o"/>
+</svg>

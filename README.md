@@ -6,11 +6,11 @@ On a phone, open the link once with internet, wait until it says the projects op
 
 ## How it works
 
-- `index.html`, `projects.js`, `hub.js`: the Hub. The list of projects is in `projects.js`
-- `img/`: the covers, drawn by `tools/cards/cards.py`
+**[INDEX.md](INDEX.md) says which file to open for each kind of change.**
+
 - `apps/`: a copy of each project, with fonts and libraries saved here so nothing comes from another site
 - The Legends games are not copied: the Hub starts the offline copy that https://gbrlfrtssz.github.io/legends/ already keeps, so they are always the latest version
-- `hub.js` downloads the projects file by file and checks each one; `sw.js` serves them. An update only downloads the files that changed
+- `js/offline.js` downloads the projects file by file and checks each one; `sw.js` serves them. An update only downloads the files that changed
 
 | Project | Source |
 | --- | --- |

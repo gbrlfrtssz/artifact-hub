@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#E32B32"/>
+  <g transform="rotate(-14 422 210)">
+    <rect x="-80" y="246" width="1010" height="120" fill="#fff"/>
+    <rect x="-80" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="-80" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="-40" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="0" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="0" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="40" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="80" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="80" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="120" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="160" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="160" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="200" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="240" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="240" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="280" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="320" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="320" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="360" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="400" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="400" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="440" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="480" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="480" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="520" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="560" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="560" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="600" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="640" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="640" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="680" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="720" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="720" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="760" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="800" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="800" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="840" y="286" width="40" height="40" fill="#15151B"/>
+    <rect x="880" y="246" width="40" height="40" fill="#15151B"/>
+    <rect x="880" y="326" width="40" height="40" fill="#15151B"/>
+    <rect x="920" y="286" width="40" height="40" fill="#15151B"/>
+  </g>
+  <path d="M196 420c10-70 100-92 226-92s216 22 226 92z" fill="#FFC72C" class="o"/>
+  <path
+    d="M276 200C276 82 340 42 422 42s146 40 146 158c0 84-30 158-146 158S276 284 276 200Z"
+    fill="#1F6FE0"
+    class="o"
+  />
+  <path d="M290 262c40 26 224 26 264 0-10 60-50 96-132 96s-122-36-132-96Z" fill="#fff" class="o"/>
+  <path d="M392 44h60l10 92h-80z" fill="#fff"/>
+  <rect x="284" y="140" width="276" height="96" rx="30" fill="#22212C" class="o"/>
+  <path d="M318 164h52l-16 48h-46zM388 164h22l-16 48h-22z" fill="#8FA6D8"/>
+  <circle cx="280" cy="188" r="15" fill="#FFC72C" class="o"/>
+  <circle cx="564" cy="188" r="15" fill="#FFC72C" class="o"/>
+  <path d="M386 304h72M396 326h52" class="o"/>
+</svg>

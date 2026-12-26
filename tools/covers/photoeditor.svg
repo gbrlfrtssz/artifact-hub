@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <rect width="844" height="420" fill="#B4CFE4"/>
+  <g transform="translate(-84 -42) scale(1.2)">
+    <g fill="none" stroke="#E5352C" stroke-width="15">
+      <path opacity=".22" d="M398 168h268v176H398z"/>
+      <path opacity=".5" d="M334 134h268v176H334z"/>
+    </g>
+    <clipPath id="l9">
+      <rect x="178" y="58" width="268" height="176"/>
+    </clipPath>
+    <g clip-path="url(#l9)">
+      <rect x="178" y="58" width="268" height="176" fill="#F7B267"/>
+      <circle cx="360.24" cy="117.84" r="34.84" fill="#FFF1D6"/>
+      <path
+        d="M178 184.72l85.76 -52.8 69.68 35.2 48.239999999999995 -21.119999999999997 64.32 38.72V234H178z"
+        fill="#C8553D"
+      />
+      <path
+        d="
+          M178 209.35999999999999q80.39999999999999 -35.2 160.79999999999998 -7.04t107.2 -5.279999999999999
+          V234H178z"
+        fill="#3F2E4F"
+      />
+    </g>
+    <path d="M262 102h268v176H262z" fill="none" stroke="#E5352C" stroke-width="15"/>
+  </g>
+</svg>

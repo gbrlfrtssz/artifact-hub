@@ -1,0 +1,72 @@
+/* Every button of the Hub. This file is also loaded inside the projects (back.js),
+   so it only has classes that start with hub-. */
+
+/* Black pill: Pause, Get the offline version, Back to ... */
+.hub-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 23px;
+  background: var(--ink);
+  color: var(--top);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s;
+}
+.hub-btn:active {
+  transform: scale(0.95);
+}
+.hub-btn[hidden] {
+  display: none;
+}
+
+/* Category tab */
+.hub-tab {
+  flex: none;
+  min-height: 44px;
+  padding: 0 15px;
+  border: 0;
+  border-radius: 22px;
+  background: none;
+  color: var(--dim);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  position: relative;
+}
+.hub-tab[aria-pressed='true'] {
+  color: var(--bg);
+}
+.hub-tab[aria-pressed='true']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 22px;
+  background: var(--ink);
+  view-transition-name: pill;
+}
+
+/* Small tab inside each project that goes back to the Hub. Its own colours: base.css is not loaded there */
+.hub-back {
+  position: fixed;
+  left: 0;
+  top: 62%;
+  z-index: 2147483000;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 56px;
+  background: #12171c;
+  color: #b4cfe4;
+  border-radius: 0 14px 14px 0;
+  opacity: 0.72;
+}

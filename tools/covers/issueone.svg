@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <rect width="844" height="420" fill="#EF4A23"/>
+  <rect x="70" y="116" width="20" height="304" fill="#fff"/>
+  <rect x="102" y="116" width="8" height="304" fill="#fff"/>
+  <rect x="120" y="116" width="30" height="304" fill="#fff"/>
+  <rect x="164" y="116" width="10" height="304" fill="#fff"/>
+  <rect x="186" y="116" width="20" height="304" fill="#fff"/>
+  <rect x="220" y="116" width="8" height="304" fill="#fff"/>
+  <rect x="242" y="116" width="34" height="304" fill="#fff"/>
+  <rect x="288" y="116" width="12" height="304" fill="#fff"/>
+  <rect x="544" y="116" width="20" height="304" fill="#fff"/>
+  <rect x="576" y="116" width="8" height="304" fill="#fff"/>
+  <rect x="594" y="116" width="30" height="304" fill="#fff"/>
+  <rect x="638" y="116" width="10" height="304" fill="#fff"/>
+  <rect x="660" y="116" width="20" height="304" fill="#fff"/>
+  <rect x="694" y="116" width="8" height="304" fill="#fff"/>
+  <rect x="716" y="116" width="34" height="304" fill="#fff"/>
+  <rect x="762" y="116" width="12" height="304" fill="#fff"/>
+  <path d="M388 36h92v384h-92V146l-46 38v-84z" fill="#15201D"/>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#1F6FD8"/>
+  <path d="M0 330h844v90H0z" fill="#F08A33" class="o"/>
+  <path d="M0 374h844" stroke="#fff" stroke-width="8"/>
+  <g stroke="#fff" stroke-width="4" opacity=".75">
+    <path d="M20 212v104"/>
+    <path d="M54 212v104"/>
+    <path d="M88 212v104"/>
+    <path d="M122 212v104"/>
+    <path d="M156 212v104"/>
+    <path d="M190 212v104"/>
+    <path d="M224 212v104"/>
+    <path d="M258 212v104"/>
+    <path d="M292 212v104"/>
+    <path d="M326 212v104"/>
+    <path d="M360 212v104"/>
+    <path d="M394 212v104"/>
+    <path d="M428 212v104"/>
+    <path d="M462 212v104"/>
+    <path d="M496 212v104"/>
+    <path d="M530 212v104"/>
+    <path d="M564 212v104"/>
+    <path d="M598 212v104"/>
+    <path d="M632 212v104"/>
+    <path d="M666 212v104"/>
+    <path d="M700 212v104"/>
+    <path d="M734 212v104"/>
+    <path d="M768 212v104"/>
+    <path d="M802 212v104"/>
+    <path d="M836 212v104"/>
+    <path d="M0 238h844"/>
+    <path d="M0 264h844"/>
+    <path d="M0 290h844"/>
+  </g>
+  <rect x="-10" y="190" width="864" height="24" fill="#fff" class="o"/>
+  <path d="M560 40l90 -52" stroke="#FFCF24" stroke-width="13" stroke-linecap="round"/>
+  <path d="M590 92l96 -40" stroke="#FFCF24" stroke-width="13" stroke-linecap="round"/>
+  <path d="M596 144l70 -20" stroke="#FFCF24" stroke-width="13" stroke-linecap="round"/>
+  <g transform="translate(436 172) rotate(-14)">
+    <circle r="122" fill="#FFCB1F" class="o"/>
+    <g fill="#1550A8" class="o">
+      <path id="b" d="M0 0C6-46-4-92-34-117A122 122 0 0 1 38-116C54-78 40-30 0 0Z"/>
+      <use href="#b" transform="rotate(120)"/>
+      <use href="#b" transform="rotate(240)"/>
+    </g>
+    <g fill="none" class="o">
+      <path id="q" d="M58-96C74-56 62-14 26 12"/>
+      <use href="#q" transform="rotate(120)"/>
+      <use href="#q" transform="rotate(240)"/>
+    </g>
+  </g>
+</svg>

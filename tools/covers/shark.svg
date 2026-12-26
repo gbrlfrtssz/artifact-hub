@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <style>
+    /* thick outline */
+    .o {
+      stroke: #15151b;
+      stroke-width: 9;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+  </style>
+  <rect width="844" height="420" fill="#FF9A5A"/>
+  <circle cx="250" cy="200" r="118" fill="#FFE08A"/>
+  <path d="M286 344C296 200 380 74 548 40 520 130 534 240 592 344Z" fill="#5C9BD3" class="o"/>
+  <path
+    d="M338 300c14-80 62-150 126-190"
+    stroke="#A9CBEC"
+    stroke-width="16"
+    fill="none"
+    stroke-linecap="round"
+  />
+  <g transform="translate(612 196)">
+    <circle r="76" fill="#fff" class="o"/>
+    <path d="M0-30l29 21-11 34h-36l-11-34z" fill="#1277C4" class="o"/>
+    <path d="M0-30v-44M29-9l42-14M18 25l26 36M-18 25l-26 36M-29-9l-42-14" class="o"/>
+  </g>
+  <path
+    d="M-10 318q53-44 106 0t106 0 106 0 106 0 106 0 106 0 106 0 106 0 106 0v112H-10z"
+    fill="#18AFCB"
+    class="o"
+  />
+  <path d="M-10 372q53-34 106 0t106 0 106 0 106 0 106 0 106 0 106 0 106 0 106 0v60H-10z" fill="#0C86A4"/>
+</svg>
