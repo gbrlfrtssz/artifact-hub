@@ -656,7 +656,7 @@
 }
 },
 "photoeditor": {
-"size": 106518166,
+"size": 106521772,
 "files": {
 "apps/photoeditor/LICENSES.txt": [
 "d1bf0bbdfe512cc7",
@@ -699,8 +699,8 @@
 74561
 ],
 "apps/photoeditor/app.js": [
-"8c42cd1eef598a1a",
-4067007
+"f082bdda4939cd6b",
+4070613
 ],
 "apps/photoeditor/icon.png": [
 "b56a0d3a86bb8e54",
@@ -730,5 +730,5 @@
 "crumbs": {
 "size": 2600000
 },
-"_built": "2026-12-27T06:49:09+00:00"
+"_built": "2026-12-27T07:35:54+00:00"
 }
