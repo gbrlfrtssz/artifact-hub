@@ -25,7 +25,7 @@ APPS = {
 }
 LIBS = {'html2canvas.min.js': 'lib/html2canvas.min.js', 'jspdf.umd.min.js': 'lib/jspdf.umd.min.js'}
 SKIP = ('.git', '.gitattributes', '.gitignore')
-OWN = {'legends': 9700000, 'crumbs': 650000}  # saved by their own sw.js; the size is only for the progress line
+OWN = {'legends': 9700000, 'crumbs': 2600000}  # saved by their own sw.js; the size is only for the progress line
 SHELL = ['index.html', 'back.js', 'standalone.js', 'manifest.webmanifest', 'icon.png', 'icon-app.png']
 
 

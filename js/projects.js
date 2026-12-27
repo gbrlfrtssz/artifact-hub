@@ -119,7 +119,7 @@ window.HUB = {
         {
           id: 'crumbs',
           name: 'Crumbs',
-          sub: "Sourdough recipes with baker's maths",
+          sub: 'Recipes, sourdough starters and a step by step baking mode',
           url: '../crumbs/',
           pack: 'crumbs',
           wide: 1,

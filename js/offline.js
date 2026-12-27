@@ -265,6 +265,7 @@ async function download(url, count) {
 async function start(id, progress) {
   const sw = navigator.serviceWorker;
   const scope = new URL(`../${id}/`, base).href;
+  const quiet = id === LEGENDS ? 60000 : 300000; // ms without news before giving up; the others send none
   let beat = Date.now();
   sw.addEventListener('message', (e) => {
     const m = e.data || {};
@@ -279,7 +280,7 @@ async function start(id, progress) {
   if (next) {
     await new Promise((ok, no) => {
       const timer = setInterval(() => {
-        if (Date.now() - beat > 60000) end(no, new Error(id + ' stopped'));
+        if (Date.now() - beat > quiet) end(no, new Error(id + ' stopped'));
       }, 5000);
       const end = (result, value) => {
         clearInterval(timer);

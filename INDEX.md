@@ -26,10 +26,6 @@ Covers: `tools/covers/footy.svg`, `tools/covers/speccy.svg`, `tools/covers/spike
 
 Icons: `icon.svg` is the drawing, `icon.png` the browser tab, `icon-app.png` the phone's home screen.
 
-## Waiting to be published
-
-Crumbs: follow `tools/publish-crumbs.md`.
-
 ## Never edit by hand
 
 - `apps/`: copies. Change the project in its own repository, then follow "When a project changes" in `README.md`
