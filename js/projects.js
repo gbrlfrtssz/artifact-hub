@@ -1,9 +1,10 @@
 // The list on the Hub. To add a project: an entry here, a cover in tools/covers/ and its folder in tools/build.py.
 // wide: large tile on a phone.
+// Pole and Shark Legends are hidden, not deleted: their covers stay and their entries are in commit 603dbcc.
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '1.2',
+  version: '1.3',
   groups: [
     {
       id: 'games',
@@ -32,24 +33,10 @@ window.HUB = {
           pack: 'legends',
         },
         {
-          id: 'pole',
-          name: 'Pole Legends',
-          sub: 'Grand Prix racing',
-          url: '../legends/pole/',
-          pack: 'legends',
-        },
-        {
           id: 'hoop',
           name: 'Hoop Legends',
           sub: 'NBA five on five',
           url: '../legends/hoop/',
-          pack: 'legends',
-        },
-        {
-          id: 'shark',
-          name: 'Shark Legends',
-          sub: 'Futevôlei on the beach',
-          url: '../legends/shark/',
           pack: 'legends',
           wide: 1,
         },
