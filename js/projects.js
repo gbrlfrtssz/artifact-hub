@@ -3,7 +3,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '1.1',
+  version: '1.2',
   groups: [
     {
       id: 'games',
@@ -108,6 +108,20 @@ window.HUB = {
           sub: 'Reads a board and explains the best moves. Best on a computer',
           url: 'apps/chess/',
           pack: 'chess',
+          wide: 1,
+        },
+      ],
+    },
+    {
+      id: 'kitchen',
+      name: 'Kitchen',
+      items: [
+        {
+          id: 'crumbs',
+          name: 'Crumbs',
+          sub: "Sourdough recipes with baker's maths",
+          url: '../crumbs/',
+          pack: 'crumbs',
           wide: 1,
         },
       ],

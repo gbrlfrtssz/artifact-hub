@@ -10,11 +10,13 @@ On a phone, open the link once with internet, wait until it says the projects op
 
 - `apps/`: a copy of each project, with fonts and libraries saved here so nothing comes from another site
 - The Legends games are not copied: the Hub starts the offline copy that https://gbrlfrtssz.github.io/legends/ already keeps, so they are always the latest version
+- Crumbs is not copied either: the Hub starts the offline copy at https://gbrlfrtssz.github.io/crumbs/. Recipes stay in the browser, never here
 - `js/offline.js` downloads the projects file by file and checks each one; `sw.js` serves them. An update only downloads the files that changed
 
 | Project | Source |
 | --- | --- |
 | Legends games | [legends](https://github.com/gbrlfrtssz/legends) |
+| Crumbs | [crumbs](https://github.com/gbrlfrtssz/crumbs), branch `gh-pages` |
 | Gllry | [gllry](https://github.com/gbrlfrtssz/gllry) |
 | Afterframe | [photoeditor](https://github.com/gbrlfrtssz/photoeditor), branch `gh-pages` |
 | Shiftboard | [shiftboard](https://github.com/gbrlfrtssz/shiftboard) |

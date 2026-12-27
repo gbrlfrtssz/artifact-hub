@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <rect width="844" height="420" fill="#5A1A2B"/>
+  <circle cx="422" cy="250" r="236" fill="#6D2437"/>
+  <rect y="338" width="844" height="82" fill="#F6CF65"/>
+  <rect y="338" width="844" height="12" fill="#E3B544"/>
+  <defs>
+    <g id="ear" fill="#F6CF65">
+      <path d="M-3-120h6V150h-6z"/>
+      <ellipse cy="-134" rx="11" ry="25"/>
+      <g id="grain">
+        <ellipse cx="-17" cy="-98" rx="10" ry="24" transform="rotate(-28 -17 -98)"/>
+        <ellipse cx="17" cy="-98" rx="10" ry="24" transform="rotate(28 17 -98)"/>
+      </g>
+      <use href="#grain" y="36"/>
+      <use href="#grain" y="72"/>
+    </g>
+  </defs>
+  <use href="#ear" transform="translate(166 212) rotate(-14)"/>
+  <use href="#ear" transform="translate(98 252) rotate(-24) scale(.8)"/>
+  <use href="#ear" transform="translate(678 212) rotate(14)"/>
+  <use href="#ear" transform="translate(746 252) rotate(24) scale(.8)"/>
+  <!-- loaf -->
+  <ellipse cx="400" cy="356" rx="196" ry="14" fill="#B98A26"/>
+  <path d="M206 276C206 146 300 82 400 82s194 64 194 194c0 58-70 78-194 78s-194-20-194-78z" fill="#C8692B"/>
+  <path d="M206 276C206 146 300 82 400 82s194 64 194 194c0 8-1 15-4 21-8-122-96-176-190-176S218 175 210 297
+      c-3-6-4-13-4-21z"
+    fill="#E08A3E"/>
+  <!-- scoring -->
+  <g fill="#FBE7B8">
+    <path d="M262 262c14-72 66-116 142-124-50 28-84 66-98 120-6 22-48 24-44 4z"/>
+    <path d="M362 284c12-62 54-102 122-112-42 26-68 58-80 106-6 22-46 24-42 6z"/>
+    <path d="M462 298c8-42 34-70 78-82-24 22-36 44-42 76-4 18-38 22-36 6z"/>
+  </g>
+  <!-- slice -->
+  <g transform="translate(560 292) rotate(8)">
+    <path d="M-76 6c-22-30 0-74 76-74S98-24 76 6v46q0 12-12 12H-64q-12 0-12-12z" fill="#A9521F"/>
+    <path d="M-62 2c-20-22-2-56 62-56S82-20 62 2v40q0 8-8 8H-54q-8 0-8-8z" fill="#FBE7B8"/>
+    <g fill="#E9C888">
+      <ellipse cx="-30" cy="-18" rx="11" ry="7"/>
+      <ellipse cx="14" cy="-28" rx="8" ry="5"/>
+      <ellipse cx="34" cy="0" rx="12" ry="8"/>
+      <ellipse cx="-8" cy="8" rx="9" ry="6"/>
+      <ellipse cx="-36" cy="26" rx="8" ry="5"/>
+      <ellipse cx="18" cy="30" rx="10" ry="6"/>
+    </g>
+  </g>
+  <!-- crumbs -->
+  <g fill="#C8692B">
+    <circle cx="676" cy="372" r="8"/>
+    <circle cx="706" cy="386" r="5"/>
+    <circle cx="648" cy="392" r="5"/>
+    <circle cx="190" cy="382" r="7"/>
+    <circle cx="222" cy="396" r="4"/>
+    <circle cx="158" cy="396" r="4"/>
+  </g>
+</svg>

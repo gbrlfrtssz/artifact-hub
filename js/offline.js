@@ -3,7 +3,8 @@
 import { $, items, say, store } from './hub.js';
 
 const base = new URL('..', import.meta.url);
-const LEGENDS = 'legends'; // keeps its own offline copy at /legends/, so the Hub only has to start it
+const OWN = ['legends', 'crumbs']; // keep their own offline copy, at /<id>/, so the Hub only has to start it
+const LEGENDS = 'legends'; // the only one of them that reports its progress
 const BIG = 3e6; // bytes: files from this size on are downloaded one by one, easier on a phone's memory
 const STUCK = 20000; // ms without news before a download starts again
 
@@ -60,7 +61,7 @@ export async function offline() {
   const failed = [];
   const run = async (id) => {
     try {
-      const news = id === LEGENDS ? await legends(progress) : await save(id, packs[id], progress);
+      const news = OWN.includes(id) ? await start(id, progress) : await save(id, packs[id], progress);
       if (news) changed = true;
     } catch (e) {
       console.warn(id, e);
@@ -86,9 +87,9 @@ export async function offline() {
 
 // What this device already has
 async function look() {
-  const scope = new URL('../legends/', base).href;
   for (const id of ids) {
-    if (id === LEGENDS) ready[id] = !!(await navigator.serviceWorker.getRegistration(scope))?.active;
+    const scope = new URL(`../${id}/`, base).href;
+    if (OWN.includes(id)) ready[id] = !!(await navigator.serviceWorker.getRegistration(scope))?.active;
     else ready[id] = !!(await saved(id));
     paint(id, ready[id] ? 1 : 0);
   }
@@ -260,14 +261,14 @@ async function download(url, count) {
   }
 }
 
-// Starts or updates the offline copy of the Legends games. Returns true when there was a new version.
-async function legends(progress) {
+// Starts or updates a project that keeps its own offline copy. Returns true when there was a new version.
+async function start(id, progress) {
   const sw = navigator.serviceWorker;
-  const scope = new URL('../legends/', base).href;
+  const scope = new URL(`../${id}/`, base).href;
   let beat = Date.now();
   sw.addEventListener('message', (e) => {
     const m = e.data || {};
-    if (!m.of || !busy) return;
+    if (id !== LEGENDS || !m.of || !busy) return;
     beat = Date.now();
     progress.step(LEGENDS, m.n / m.of);
   });
@@ -278,21 +279,23 @@ async function legends(progress) {
   if (next) {
     await new Promise((ok, no) => {
       const timer = setInterval(() => {
-        if (Date.now() - beat > 60000) end(no, new Error('legends stopped'));
+        if (Date.now() - beat > 60000) end(no, new Error(id + ' stopped'));
       }, 5000);
       const end = (result, value) => {
         clearInterval(timer);
         result(value);
       };
       const look = () => {
-        if (next.state === 'activated') end(ok);
-        if (next.state === 'redundant') end(no, new Error('legends'));
+        // Crumbs keeps a new version waiting until its own "update" button is used: saved is enough here.
+        const waits = next.state === 'installed' && reg.active && id !== LEGENDS;
+        if (next.state === 'activated' || waits) end(ok);
+        if (next.state === 'redundant') end(no, new Error(id));
       };
       next.addEventListener('statechange', look);
       look();
     });
   }
-  progress.done(LEGENDS);
+  progress.done(id);
   return !!next;
 }
 

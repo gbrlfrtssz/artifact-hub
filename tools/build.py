@@ -25,7 +25,7 @@ APPS = {
 }
 LIBS = {'html2canvas.min.js': 'lib/html2canvas.min.js', 'jspdf.umd.min.js': 'lib/jspdf.umd.min.js'}
 SKIP = ('.git', '.gitattributes', '.gitignore')
-LEGENDS_SIZE = 9700000  # saved by /legends/sw.js; the size is only for the progress line
+OWN = {'legends': 9700000, 'crumbs': 650000}  # saved by their own sw.js; the size is only for the progress line
 SHELL = ['index.html', 'back.js', 'standalone.js', 'manifest.webmanifest', 'icon.png', 'icon-app.png']
 
 
@@ -79,7 +79,7 @@ def packs():
         size = sum(map(os.path.getsize, fs))
         out[app] = {'size': size, 'files': {f: [digest(f), os.path.getsize(f)] for f in fs}}
         print(app, round(size / 1e6, 1), 'MB')
-    out['legends'] = {'size': LEGENDS_SIZE}
+    out.update({id: {'size': size} for id, size in OWN.items()})
     # shown on the Hub as the version
     out['_built'] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
     json.dump(out, open('packs.json', 'w'), indent=0)
