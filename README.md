@@ -23,7 +23,7 @@ On a phone, open the link once with internet, wait until it says the projects op
 | Issue One | [IssueOneApp](https://github.com/gbrlfrtssz/IssueOneApp) |
 | Chess Companion | [chess](https://github.com/gbrlfrtssz/chess) |
 
-Newsletter, Payslip and Barrington Study Assistant are private: the Online versions tab only links to them in Claude, and they need internet and the owner's account.
+Newsletter, Payslip, Barrington Study Assistant and Bus and tram are private: the Online versions tab only links to them in Claude, and they need internet and the owner's account.
 
 ## When a project changes
 

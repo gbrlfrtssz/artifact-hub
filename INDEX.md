@@ -22,7 +22,8 @@ Open only the file of the row you need. `tools/build.py` stops if a file is miss
 Covers: `tools/covers/footy.svg`, `tools/covers/speccy.svg`, `tools/covers/spike.svg`, `tools/covers/pole.svg`,
 `tools/covers/hoop.svg`, `tools/covers/shark.svg`, `tools/covers/gllry.svg`, `tools/covers/photoeditor.svg`,
 `tools/covers/issueone.svg`, `tools/covers/shiftboard.svg`, `tools/covers/newsletter.svg`, `tools/covers/chess.svg`,
-`tools/covers/payslip.svg`, `tools/covers/barrington.svg`, `tools/covers/crumbs.svg`.
+`tools/covers/payslip.svg`, `tools/covers/barrington.svg`, `tools/covers/crumbs.svg`,
+`tools/covers/bus.svg`.
 
 Icons: `icon.svg` is the drawing, `icon.png` the browser tab, `icon-app.png` the phone's home screen.
 
