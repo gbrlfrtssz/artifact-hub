@@ -656,11 +656,11 @@
 }
 },
 "photoeditor": {
-"size": 106551139,
+"size": 109743522,
 "files": {
 "apps/photoeditor/LICENSES.txt": [
-"d1bf0bbdfe512cc7",
-32644
+"ab028d22c2a9a704",
+77631
 ],
 "apps/photoeditor/ai/cut.js": [
 "7644fc5ee1e5b6dd",
@@ -699,16 +699,24 @@
 74561
 ],
 "apps/photoeditor/app.js": [
-"5a79938478566700",
-4099980
+"e67047e9a4667dfb",
+4182839
+],
+"apps/photoeditor/heic.js": [
+"b69c1ec3b286129c",
+2035428
 ],
 "apps/photoeditor/icon.png": [
 "b56a0d3a86bb8e54",
 6103
 ],
 "apps/photoeditor/index.html": [
-"445ea4c7a5ab227e",
-1286
+"b052f7778e1a5ff4",
+1330
+],
+"apps/photoeditor/lenses.js": [
+"666c0ba2e8718c7d",
+1029065
 ],
 "apps/photoeditor/libraw.wasm": [
 "952ad840b341a420",
@@ -730,5 +738,5 @@
 "crumbs": {
 "size": 2600000
 },
-"_built": "2026-12-27T09:16:26+00:00"
+"_built": "2026-12-28T05:10:33+00:00"
 }

@@ -4,7 +4,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '1.6',
+  version: '1.7',
   groups: [
     {
       id: 'games',
@@ -57,7 +57,7 @@ window.HUB = {
         {
           id: 'photoeditor',
           name: 'Afterframe',
-          sub: 'Film looks, RAW, masks and reels',
+          sub: 'Crop, film looks, RAW, masks and reels',
           url: 'apps/photoeditor/',
           pack: 'photoeditor',
           wide: 1,
