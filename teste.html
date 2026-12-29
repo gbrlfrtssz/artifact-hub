@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Teste do Payslip</title>
+<meta name="claude:search" content="A small test page with three buttons that open the same app in three different ways, to see which one stays in the same window on an iPhone. Powder blue with large black buttons.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#B4CFE4">
+<link rel="manifest" href="teste.webmanifest">
+<link rel="apple-touch-icon" href="icon-app.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Teste">
+<meta name="robots" content="noindex">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#B4CFE4;color:#0b0c10;color-scheme:light;font:17px/1.5 system-ui,sans-serif;
+padding:calc(28px + env(safe-area-inset-top)) 20px calc(28px + env(safe-area-inset-bottom))}
+main{max-width:480px;margin:auto}
+h1{font-size:36px;line-height:1.05;margin:0 0 12px}
+form{margin:0}
+.b{display:flex;align-items:center;gap:18px;width:100%;min-height:84px;margin:14px 0;padding:0 24px;border:0;border-radius:18px;
+background:#0b0c10;color:#fff;font:600 19px/1.25 system-ui,sans-serif;text-align:left;text-decoration:none;cursor:pointer}
+.b b{font-size:42px;color:#B4CFE4}
+.b:active{background:#c8102e}
+.b:focus-visible{outline:3px solid #c8102e;outline-offset:3px}
+#say{min-height:3em;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>Teste do Payslip</h1>
+<p>Toca em um botão por vez e vê se o Payslip abre aqui mesmo ou no app do Claude. Depois me fala qual letra ficou na mesma janela.</p>
+<button class="b" id="a"><b>A</b><span>Por código, na mesma janela</span></button>
+<form action="https://claude.ai/artifact/4d4FXpJpuUwtRw44Ewiz6V" method="get" id="f"><button class="b"><b>B</b><span>Como formulário</span></button></form>
+<button class="b" id="c"><b>C</b><span>Passando por uma página no meio</span></button>
+<p id="say" role="status"></p>
+<p>v1, versão do GitHub</p>
+</main>
+<script>
+{
+const P='https://claude.ai/artifact/4d4FXpJpuUwtRw44Ewiz6V',$=i=>document.getElementById(i);
+const say=l=>{$('say').textContent='Testando '+l+'...';setTimeout(()=>{$('say').textContent='Se nada abriu, a letra '+l+' não funciona.'},4000)};
+if(location.hash==='#ir'){history.replaceState(null,'',location.pathname);location.href=P}
+$('a').onclick=()=>{say('A');setTimeout(()=>{location.href=P},700)};
+$('f').onsubmit=()=>say('B');
+$('c').onclick=()=>{say('C');location.hash='ir';location.reload()};
+}
+</script>
+</body>
+</html>
