@@ -27,21 +27,25 @@ export const store = {
 };
 
 // On a phone, a link to claude.ai jumps to the Claude app. Two ways keep it in this window (tested on an iPhone):
-// inside Claude a link with target _top, outside Claude a form. Widgets stay as normal links: they need the app.
+// inside Claude a link with target _top, outside Claude a real form whose own button is tapped. Changing the
+// address or sending the form by script opens the app. Widgets stay as normal links: they need the app.
 const phone = matchMedia('(pointer:coarse)').matches;
 const widgets = HUB.groups.find((g) => g.id === 'widgets')?.items || [];
 const here = (p) => phone && p.url.startsWith('https://claude.ai/') && !widgets.includes(p);
-const openHere = (e) => {
-  e.preventDefault();
-  const form = document.createElement('form');
-  form.action = e.currentTarget.href;
-  document.body.append(form);
-  form.submit();
-};
 const keepHere = (a, p) => {
   if (!here(p)) return;
-  if (HUB.offline) a.addEventListener('click', openHere);
-  else a.target = '_top';
+  if (!HUB.offline) {
+    a.target = '_top';
+    return;
+  }
+  const form = document.createElement('form');
+  form.className = 'here';
+  form.action = p.url;
+  const button = document.createElement('button');
+  for (const { name, value } of a.attributes) if (name !== 'href') button.setAttribute(name, value);
+  button.append(...a.childNodes);
+  a.replaceWith(form);
+  form.append(button);
 };
 
 // Tiles. On the offline version a grey copy of the cover lies under the coloured one, which grows with the download.
@@ -91,7 +95,7 @@ $('tabs').addEventListener('click', (e) => {
 
 // Last opened
 $('list').addEventListener('click', (e) => {
-  const a = e.target.closest('a');
+  const a = e.target.closest('[data-id]');
   if (a) store.set('artifacthub_last', a.dataset.id);
 });
 const last = items.find((p) => p.id === store.get('artifacthub_last'));

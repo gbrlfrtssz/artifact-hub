@@ -85,6 +85,20 @@ h2 {
 .p.w {
   grid-column: span 2;
 }
+/* A tile that is a form button: see keepHere in js/hub.js */
+.here {
+  display: contents;
+}
+button.p {
+  align-self: start;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
 .pic {
   display: block;
   position: relative;
