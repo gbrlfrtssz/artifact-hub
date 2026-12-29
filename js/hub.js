@@ -26,6 +26,24 @@ export const store = {
   },
 };
 
+// On a phone, a link to claude.ai jumps to the Claude app. Two ways keep it in this window (tested on an iPhone):
+// inside Claude a link with target _top, outside Claude a form. Widgets stay as normal links: they need the app.
+const phone = matchMedia('(pointer:coarse)').matches;
+const widgets = HUB.groups.find((g) => g.id === 'widgets')?.items || [];
+const here = (p) => phone && p.url.startsWith('https://claude.ai/') && !widgets.includes(p);
+const openHere = (e) => {
+  e.preventDefault();
+  const form = document.createElement('form');
+  form.action = e.currentTarget.href;
+  document.body.append(form);
+  form.submit();
+};
+const keepHere = (a, p) => {
+  if (!here(p)) return;
+  if (HUB.offline) a.addEventListener('click', openHere);
+  else a.target = '_top';
+};
+
 // Tiles. On the offline version a grey copy of the cover lies under the coloured one, which grows with the download.
 const cover = (p, kind) => `<img class="${kind}" src="img/${p.id}.jpg" alt="">`;
 const tile = (p) => `
@@ -41,6 +59,7 @@ const section = (g) => `
   </section>`;
 const tab = (g) => `<button class="hub-tab" data-g="${g.id}" aria-pressed="false">${g.name}</button>`;
 $('list').innerHTML = HUB.groups.map(section).join('');
+for (const p of items) keepHere($('list').querySelector(`[data-id="${p.id}"]`), p);
 $('ver').textContent = 'v' + HUB.version;
 $('tabs').innerHTML = [{ id: 'all', name: 'All' }, ...HUB.groups].map(tab).join('');
 
@@ -79,6 +98,7 @@ const last = items.find((p) => p.id === store.get('artifacthub_last'));
 if (last) {
   $('last').textContent = 'Back to ' + last.name;
   $('last').href = last.url;
+  keepHere($('last'), last);
   $('last').hidden = false;
 }
 

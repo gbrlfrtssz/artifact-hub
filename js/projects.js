@@ -5,7 +5,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '1.9',
+  version: '2.0',
   groups: [
     {
       id: 'games',

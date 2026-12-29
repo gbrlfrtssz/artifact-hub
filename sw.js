@@ -1,6 +1,6 @@
 // Written by tools/build.py: do not edit sw.js by hand.
 // The page (js/offline.js) downloads the projects; this file only serves them.
-const SHELL = 'artifacthub-shell-a9cc9f5c039d',
+const SHELL = 'artifacthub-shell-cb83ff114bbf',
   FILES = {
  "index.html": "788d8fb333c99143",
  "back.js": "e38b809382349473",
@@ -11,9 +11,9 @@ const SHELL = 'artifacthub-shell-a9cc9f5c039d',
  "css/base.css": "70b7cafa5b0d63e4",
  "css/buttons.css": "ec23c6c98f7ae2b5",
  "css/hub.css": "5587681427df3c0c",
- "js/hub.js": "e041861af92e3445",
+ "js/hub.js": "20241977fff9e072",
  "js/offline.js": "3e1fda0e2e83241e",
- "js/projects.js": "f3920788e880b656",
+ "js/projects.js": "2a324fdb78ab21b4",
  "img/barrington.jpg": "12e05023d3414433",
  "img/bus.jpg": "0b069ebae6e71767",
  "img/chess.jpg": "85aa7a85a98e2455",
