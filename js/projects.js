@@ -1,10 +1,11 @@
 // The list on the Hub. To add a project: an entry here, a cover in tools/covers/ and its folder in tools/build.py.
+// Every new Home Screen widget goes in the Widgets category.
 // wide: large tile on a phone.
 // Pole and Shark Legends are hidden, not deleted: their covers stay and their entries are in commit 603dbcc.
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '1.8',
+  version: '1.9',
   groups: [
     {
       id: 'games',
@@ -114,6 +115,26 @@ window.HUB = {
       ],
     },
     {
+      id: 'widgets',
+      name: 'Widgets',
+      items: [
+        {
+          id: 'bus',
+          name: 'Bus and tram',
+          sub: 'Home Screen widget with the next trip',
+          url: 'https://claude.ai/artifact/589WDNRf8bcHrRRNQVL3nG',
+          wide: 1,
+        },
+        {
+          id: 'payslipwidget',
+          name: 'Payslip widget',
+          sub: 'Home Screen widget with the next pay and work days',
+          url: 'https://claude.ai/artifact/NrbQuqoEJXMCjufpDTNrtf',
+          wide: 1,
+        },
+      ],
+    },
+    {
       id: 'online',
       name: 'Online versions',
       items: [
@@ -134,12 +155,6 @@ window.HUB = {
           name: 'Barrington Study Assistant',
           sub: 'Units, resources and assessments',
           url: 'https://claude.ai/artifact/WYFfciGs2qPTgK9GkPhZe1',
-        },
-        {
-          id: 'bus',
-          name: 'Bus and tram',
-          sub: 'Home Screen widget with the next trip',
-          url: 'https://claude.ai/artifact/589WDNRf8bcHrRRNQVL3nG',
         },
       ],
     },
