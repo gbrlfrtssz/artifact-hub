@@ -656,7 +656,7 @@
 }
 },
 "photoeditor": {
-"size": 109743522,
+"size": 109891741,
 "files": {
 "apps/photoeditor/LICENSES.txt": [
 "ab028d22c2a9a704",
@@ -699,8 +699,8 @@
 74561
 ],
 "apps/photoeditor/app.js": [
-"e67047e9a4667dfb",
-4182839
+"2cc4ac4429c78222",
+4330965
 ],
 "apps/photoeditor/heic.js": [
 "b69c1ec3b286129c",
@@ -711,8 +711,8 @@
 6103
 ],
 "apps/photoeditor/index.html": [
-"b052f7778e1a5ff4",
-1330
+"60fde857b959e912",
+1423
 ],
 "apps/photoeditor/lenses.js": [
 "666c0ba2e8718c7d",
@@ -738,5 +738,5 @@
 "crumbs": {
 "size": 2600000
 },
-"_built": "2026-12-29T11:10:58+00:00"
+"_built": "2026-12-30T01:27:31+00:00"
 }
