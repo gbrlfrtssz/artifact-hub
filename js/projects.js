@@ -5,7 +5,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '2.2',
+  version: '2.3',
   groups: [
     {
       id: 'games',
@@ -141,7 +141,7 @@ window.HUB = {
         {
           id: 'newsletter',
           name: 'Newsletter',
-          sub: 'Monthly team newsletter, exported as PDF',
+          sub: 'Monthly team newsletter as PDF, plus the group chat message',
           url: 'https://claude.ai/artifact/DMGpTfjQU4Q2QG2nCVRL24',
         },
         {
