@@ -1,6 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <!-- one band for each look of the app: Classic, Maré and Zordon -->
   <rect width="844" height="420" fill="#38AEEA"/>
-  <circle cx="150" cy="80" r="190" fill="#5BC0F2"/>
+  <circle cx="110" cy="70" r="150" fill="#5BC0F2"/>
+  <path d="M262 0H844V420H202Z" fill="#CFE8EA"/>
+  <path d="M243 130C330 96 400 176 500 142S610 112 650 130V420H202Z" fill="#6DB7C3"/>
+  <path d="M238 168C330 130 400 214 500 180S610 146 650 168V420H202Z" fill="#0D4A5E"/>
+  <path d="M598 0H844V420H538Z" fill="#070C1C"/>
+  <circle cx="800" cy="20" r="150" fill="#16315F"/>
   <g transform="rotate(-6 400 220)">
     <path
       d="M280 34h250v350l-25-20-25 20-25-20-25 20-25-20-25 20-25-20-25 20-25-20-25 20z"
@@ -21,8 +27,7 @@
     <path d="M310 292h190" stroke="#C9DCE6" stroke-width="4" stroke-dasharray="10 9"/>
     <path d="M322 330h166" stroke="#22B07D" stroke-width="22" stroke-linecap="round"/>
   </g>
-  <rect x="560" y="320" width="28" height="110" rx="8" fill="#0E6C9E"/>
-  <rect x="600" y="278" width="28" height="152" rx="8" fill="#0E6C9E"/>
-  <rect x="640" y="298" width="28" height="132" rx="8" fill="#0E6C9E"/>
-  <rect x="680" y="222" width="28" height="208" rx="8" fill="#FFD54A"/>
+  <path d="M664 210l62 36v72l-62 36-62-36v-72z" fill="none" stroke="#FFC56B" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M640 284l17 17 32-38" fill="none" stroke="#FFC56B" stroke-width="13" stroke-linecap="round"
+    stroke-linejoin="round"/>
 </svg>

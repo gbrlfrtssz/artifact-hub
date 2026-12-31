@@ -11,35 +11,32 @@
     <rect x="696" y="290" width="88" height="88" rx="24" fill="#ff7a72"/>
   </g>
   <rect x="208" y="52" width="428" height="328" rx="48" fill="#150d33" opacity=".45"/>
-  <rect x="208" y="40" width="428" height="328" rx="48" fill="#0f2f4c"/>
-  <rect x="244" y="74" width="80" height="80" rx="24" fill="#4fb3e8"/>
-  <path d="M302 98q-6-10-18-10-18 0-18 13t18 13 18 13-18 13q-12 0-18-10M284 80v68" fill="none" stroke="#fff"
-    stroke-width="8" stroke-linecap="round"/>
-  <path d="M356 98h150" stroke="#fff" stroke-width="24" stroke-linecap="round"/>
-  <path d="M352 136h90" stroke="#7ea3c4" stroke-width="13" stroke-linecap="round"/>
-  <g fill="none" stroke="#bcd9f2" stroke-width="7" stroke-linecap="round">
-    <path d="M592 104a22 22 0 1 1-7-16"/>
-    <path d="M588 72v18h-18"/>
+  <clipPath id="w"><rect x="208" y="40" width="428" height="328" rx="48"/></clipPath>
+  <g clip-path="url(#w)">
+    <rect x="208" y="40" width="428" height="328" fill="#fff"/>
+    <path d="M208 190C300 150 380 226 470 190S590 164 636 184V368H208Z" fill="#6db7c3"/>
+    <path d="M208 216C300 176 380 246 470 212S590 188 636 208V368H208Z" fill="#0d4a5e"/>
   </g>
-  <g stroke-width="18">
-    <path d="M253 192h180" stroke="#4fb3e8" stroke-linecap="round"/>
-    <path d="M442 192h50" stroke="#cfe6f5"/>
-    <path d="M501 192h90" stroke="#8fd17a" stroke-linecap="round"/>
-  </g>
+  <path d="M252 84h120" stroke="#9db9c1" stroke-width="13" stroke-linecap="round"/>
+  <path d="M258 126h170" stroke="#0b3645" stroke-width="30" stroke-linecap="round"/>
+  <path d="M530 74v100" stroke="#0b3645" stroke-width="8" stroke-linecap="round"/>
+  <path d="M534 78h58q10 0 10 10v18h-68z" fill="#d8402c"/>
+  <path d="M534 106h68v18q0 10-10 10h-58z" fill="#f6c832"/>
+  <!-- the fortnight: days with work, today, and Higher Duties with a gold edge -->
   <g>
-    <rect x="262" y="232" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="309" y="232" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="356" y="232" width="38" height="36" rx="11" fill="#24507a"/>
-    <rect x="403" y="232" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="450" y="232" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="497" y="232" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="544" y="232" width="38" height="36" rx="11" fill="#24507a"/>
-    <rect x="262" y="277" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="309" y="277" width="38" height="36" rx="11" fill="#24507a"/>
-    <rect x="356" y="277" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="403" y="277" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="450" y="277" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="497" y="277" width="38" height="36" rx="11" fill="#4fb3e8"/>
-    <rect x="544" y="277" width="38" height="36" rx="11" fill="#24507a"/>
+    <rect x="250" y="236" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="300" y="236" width="42" height="42" rx="12" fill="#fff"/>
+    <rect x="350" y="236" width="42" height="42" rx="12" fill="#fff"/>
+    <rect x="400" y="236" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="450" y="236" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="500" y="236" width="42" height="42" rx="12" fill="#fff"/>
+    <rect x="550" y="236" width="42" height="42" rx="12" fill="#fff" stroke="#f6c832" stroke-width="4"/>
+    <rect x="250" y="286" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="300" y="286" width="42" height="42" rx="12" fill="#fff"/>
+    <rect x="350" y="286" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="400" y="286" width="42" height="42" rx="12" fill="#f6c832"/>
+    <rect x="450" y="286" width="42" height="42" rx="12" fill="#fff"/>
+    <rect x="500" y="286" width="42" height="42" rx="12" fill="#2b6275"/>
+    <rect x="550" y="286" width="42" height="42" rx="12" fill="#fff" stroke="#f6c832" stroke-width="4"/>
   </g>
 </svg>

@@ -5,7 +5,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '2.1',
+  version: '2.2',
   groups: [
     {
       id: 'games',
@@ -128,7 +128,7 @@ window.HUB = {
         {
           id: 'payslipwidget',
           name: 'Payslip widget',
-          sub: 'Home Screen widget with the next pay and work days',
+          sub: 'Home Screen widget with the next pay and a calendar of work days',
           url: 'https://claude.ai/artifact/NrbQuqoEJXMCjufpDTNrtf',
           wide: 1,
         },
@@ -147,7 +147,7 @@ window.HUB = {
         {
           id: 'payslip',
           name: 'Payslip',
-          sub: 'Roster, pay, bills and history',
+          sub: 'Roster, pay, bills and history, in three looks',
           url: 'https://claude.ai/artifact/4d4FXpJpuUwtRw44Ewiz6V',
         },
         {
