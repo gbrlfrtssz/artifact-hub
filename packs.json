@@ -127,7 +127,7 @@
 }
 },
 "issueone": {
-"size": 24600529,
+"size": 24601911,
 "files": {
 "apps/issueone/apple-touch-icon.png": [
 "5904c6c5275b94a2",
@@ -590,20 +590,20 @@
 630798
 ],
 "apps/issueone/index.html": [
-"da862e035094cf49",
-28032
+"4583973bfda2e4d8",
+28458
 ],
 "apps/issueone/js/app.js": [
-"3634a2b0817f4bd9",
-74012
+"32ad4e0a3be41689",
+74949
 ],
 "apps/issueone/js/art.js": [
 "bbb65d3bdb29bcb8",
 12913
 ],
 "apps/issueone/js/brand.js": [
-"3d7a9a7e3ab526ba",
-2986
+"ec5bae7f9dde1fd5",
+3005
 ],
 "apps/issueone/js/core.js": [
 "3f6c278e84dbb4db",
@@ -656,7 +656,7 @@
 }
 },
 "photoeditor": {
-"size": 109914549,
+"size": 109915688,
 "files": {
 "apps/photoeditor/LICENSES.txt": [
 "ab028d22c2a9a704",
@@ -699,8 +699,8 @@
 74561
 ],
 "apps/photoeditor/app.js": [
-"c267e1a5472440ab",
-4353750
+"c2a10c5e322fdfe9",
+4354889
 ],
 "apps/photoeditor/heic.js": [
 "b69c1ec3b286129c",
@@ -738,5 +738,5 @@
 "crumbs": {
 "size": 2600000
 },
-"_built": "2027-01-02T00:57:28+00:00"
+"_built": "2027-01-02T01:58:12+00:00"
 }

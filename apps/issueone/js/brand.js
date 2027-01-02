@@ -2,6 +2,7 @@
 (() => {
 const T = TV, e = T.esc;
 T.NAME = 'Issue One';
+T.VERSION = '1.1';
 /* the mark: a barcode whose tallest bar is the figure 1 */
 T.mark = (one = '#ef4a23', bars = 'currentColor', cls = '') => `<svg class="mk ${cls}" viewBox="0 0 64 64" preserveAspectRatio="${cls === 'fit' ? 'none' : 'xMidYMid'}" aria-hidden="true"><g fill="${bars}"><rect x="2" y="16" width="4" height="42"/><rect x="9" y="16" width="7" height="42"/><rect x="19" y="16" width="2.5" height="42"/><rect x="44" y="16" width="2.5" height="42"/><rect x="49.5" y="16" width="6" height="42"/><rect x="59" y="16" width="3" height="42"/></g><path fill="${one}" d="M30 5H40V58H30V18L25 22V11Z"/></svg>`;
 T.issue = t => t.example ? 'Sample issue' : 'Issue ' + String(t.issue || 1).padStart(2, '0');
