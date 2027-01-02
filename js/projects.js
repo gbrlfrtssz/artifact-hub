@@ -5,7 +5,7 @@
 // pack: which download the project belongs to (packs.json). Without it the tile is only an online link.
 window.HUB = {
   offline: true,
-  version: '2.7',
+  version: '2.8',
   groups: [
     {
       id: 'games',
@@ -155,6 +155,12 @@ window.HUB = {
           name: 'Barrington Study Assistant',
           sub: 'Units, resources and assessments',
           url: 'https://claude.ai/artifact/WYFfciGs2qPTgK9GkPhZe1',
+        },
+        {
+          id: 'chassi',
+          name: 'Chassi',
+          sub: 'Reads a used car or motorcycle ad and says if it is worth buying',
+          url: 'https://claude.ai/artifact/8h6M9Uzdzz67ZTHbxkupsW',
         },
       ],
     },

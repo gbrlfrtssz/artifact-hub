@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 420">
+  <!-- the studio of the app: graphite car under the verdict dial -->
+  <rect width="844" height="420" fill="#DDE1E5"/>
+  <path d="M0 296H844V420H0Z" fill="#C3C9CF"/>
+  <!-- dial: bad, with conditions, good -->
+  <g fill="none" stroke-width="26">
+    <path d="M232 236A190 190 0 0 1 327 71.500" stroke="#BF2B2B"/>
+    <path d="M343 63.300A190 190 0 0 1 501 63.300" stroke="#FF9314"/>
+    <path d="M517 71.500A190 190 0 0 1 612 236" stroke="#0A7A50"/>
+  </g>
+  <path d="M414 190 458 62 430 194Z" fill="#16181B" stroke="#16181B" stroke-width="6" stroke-linejoin="round"/>
+  <ellipse cx="422" cy="366" rx="270" ry="14" fill="#9DA5AD"/>
+  <!-- car -->
+  <path
+    d="M172 306C170 276 178 258 208 250C262 206 330 190 404 190C476 190 522 212 560 244C616 250 660 264 672 292
+      C676 322 668 338 648 340H190C178 336 173 324 172 306Z"
+    fill="#2A2E33"
+  />
+  <path d="M246 248C296 216 350 206 404 206C458 206 498 222 530 246Z" fill="#8E98A2"/>
+  <path d="M400 204H414L410 250H394Z" fill="#2A2E33"/>
+  <path d="M190 268C330 258 520 258 650 278" fill="none" stroke="#6F7780" stroke-width="5" stroke-linecap="round"/>
+  <path d="M618 268C640 272 656 280 664 292Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M180 276C186 268 196 263 210 261" fill="none" stroke="#FF9314" stroke-width="9" stroke-linecap="round"/>
+  <g fill="#16181B">
+    <circle cx="268" cy="326" r="42"/>
+    <circle cx="576" cy="326" r="42"/>
+  </g>
+  <g fill="#E8EBEE">
+    <circle cx="268" cy="326" r="24"/>
+    <circle cx="576" cy="326" r="24"/>
+  </g>
+  <g fill="#FF9314">
+    <circle cx="268" cy="326" r="8"/>
+    <circle cx="576" cy="326" r="8"/>
+  </g>
+</svg>
